@@ -2,7 +2,7 @@ h2. How can I modify how the Suggest results are displayed?
 
 As of version 4.0, all modification can be done from within the template files. We recommend that you create your own template as a copy of the existing template file @form.advancedsuggest.phtml@ (to be found in @app\design\frontend\base\default\template\factfinder\@) and then use the new template in @app\design\frontend\base\default\layout\factfinder.xml@).
 
-The template file contains a rather long JavaScript method called @loadDataCallback@. The function is responsible for constructing the whole Suggest result from the JSON response delivered by the module. The downside is that you have to generate the Suggest result in code instead of just defining a few HTML templates. The upside, however, is that you can create pretty much anything within this function. The original @form.advancedsuggest.phtml@ showcases the following capabilities:
+The template file contains a rather long JavaScript method called @loadDataCallback@. This and potentially the CSS are the only places you need to make changes to. The function is responsible for constructing the whole Suggest result from the JSON response delivered by the module. The downside is that you have to generate the Suggest result in code instead of just defining a few HTML templates. The upside, however, is that you can create pretty much anything within this function. The original @form.advancedsuggest.phtml@ showcases the following capabilities:
 
 * Using results from all FACT-Finder channels (primary and all secondary channels)
 * Grouping by channel and inserting of headlines without compromising script.aculo.us's keyboard control
@@ -19,3 +19,11 @@ A whole lot more can be thought of:
 * ...and so on
 
 However, there are a few things you need to pay attention to, when creating your own @loadDataCallback@ for everything to go smoothly.
+
+Firstly, about the callback function:
+The only parameter to the callback is an array of Objects. Each item represents one Suggest result and its properties correspond to the fields returned by FACT-Finder. In addition, if secondary channels are considered for Suggest, each item will also contain a property "channel" which contains the identifier of the channel it is from. The callback should return the whole HTML structure that goes into the autocompletion target as one string.
+
+Secondly, about the HTML structure you create:
+For keyboard control to work, every suggest item (whatever element type it is) has to have the class @selectable-item@. You should also add an invisible element (@style="display: none;@) with both the @selected@ and the @selectable-item@ classes above all others, so that on displaying the result list, no element is pre-selected.
+Any item with a non-empty title tag will be clickable and the title will be used as the search term. Clicking on an item with an empty or without a title tag will not trigger the search.
+It does not matter which HTML elements you use to build your structure as long as they satisfy the above requirements for classes and title attributes.
