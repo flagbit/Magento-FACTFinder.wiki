@@ -6,4 +6,4 @@ Welcome to the Magento-FACTFinder wiki!
 
 # For Developers
 
-[Developer's FAQ]
+[[Developer's FAQ]]
