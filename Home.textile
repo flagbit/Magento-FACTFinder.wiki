@@ -1,9 +1,9 @@
 Welcome to the Magento-FACTFinder wiki!
 
-== For Administrators ==
+h1. For Administrators
 
 [[Customization Guide]]
 
-== For Developers ==
+h1. For Developers
 
 [[Developer's FAQ]]
