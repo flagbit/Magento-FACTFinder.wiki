@@ -1,3 +1,7 @@
+h2. Can I use a different Slider?
+
+Yes! For starters, the module comes with an alternative template, that looks very similar but uses the built-in "script.aculo.us slider":http://madrobby.github.com/scriptaculous/slider/ slider functionality.
+
 h2. How can I modify how the Suggest results are displayed?
 
 As of version 4.0, all modification can be done from within the template files. We recommend that you create your own template as a copy of the existing template file @form.advancedsuggest.phtml@ (to be found in @app\design\frontend\base\default\template\factfinder\@) and then use the new template in @app\design\frontend\base\default\layout\factfinder.xml@).
