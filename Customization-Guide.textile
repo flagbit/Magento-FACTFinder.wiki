@@ -1,6 +1,6 @@
 h2. Can I use a different Slider?
 
-Yes! For starters, the module comes with an alternative template, that looks very similar but uses the built-in "script.aculo.us slider":http://madrobby.github.com/scriptaculous/slider/ slider functionality.
+Yes! For starters, the module comes with an alternative template, that looks very similar but uses the built-in "script.aculo.us slider":http://madrobby.github.com/scriptaculous/slider/ slider functionality. In addition you can always create your own template, using the two existing ones as example code. When doing so, pay attention to where the PHP variables are inserted.
 
 h2. How can I modify how the Suggest results are displayed?
 
