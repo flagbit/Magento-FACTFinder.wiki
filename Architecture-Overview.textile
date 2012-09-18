@@ -1,3 +1,5 @@
+(Note: all this information only applies to module version 4.0 and later)
+
 So you want to dive into the module and wonder how all those models tie in together. But you don't want to read through *all* those lines of code to get the gist. That's what this page is for.
 
 h3. The Big Picture
@@ -28,4 +30,18 @@ Now, this is actually part of the module. Specifically, this refers to the class
 
 h3. The Handler Models
 
-This is the last layer which turns all that FACT-Finder data into objects that can be used by Magento's blocks and templates and so on.
+This is the last layer which turns all that FACT-Finder data into objects that can be used by Magento's blocks and templates and so on. Thanks to the Facade's logic for reusing Adapters, there is no direct correlation between Handlers and Adapters. One Handler can use multiple Adapters and one Adapter can be used by multiple Handlers. This way Handlers can group functionality by one purpose, regardless of where the data is supplied by FACT-Finder.
+
+The module ships with the following Handlers which all derive from an @Abstract@ Handler:
+
+* @Search@
+* @SecondarySearch@
+* @Suggest@
+* @TagCloud@
+* @Recommendations@
+* @ProductCampaign@, subclassed by:
+** @ProductDetailCampaign@
+** @ShoppingCartCampaign@
+* @CheckStatus@
+
+This is the main place to add functionality. If want to add a feature that represents a new way to process data delivered by FACT-Finder, go and add a new Handler class.
