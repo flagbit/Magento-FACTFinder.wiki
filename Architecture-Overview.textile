@@ -24,4 +24,4 @@ For the module we made one customization to the framework. Namely, we introduced
 
 h3. The Facade Model
 
-Now, this is actually part of the module. Specifically, this refers to the class `Flagbit_FactFinder_Model_Facade`. What it does is hide the framework specifics for the rest of the module (hence, the name). 
+Now, this is actually part of the module. Specifically, this refers to the class `Flagbit_FactFinder_Model_Facade`. What it does is hide the framework specifics for the rest of the module (hence, the name). Most importantly, it holds all necessary Adapters and figures out when it can reuse them or when it has to provide a new one. It also allows other classes to configure those Adapters. In addition it bundles all the getters you can find on the Adapters (e.g. for the result of the `SearchAdapter`, for pushed products on a `CampaignAdapter` or for the items on a `TagCloudAdapter`). It also takes care of error handling.
