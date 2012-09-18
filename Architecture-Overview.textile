@@ -16,7 +16,7 @@ The following sections will describe each of these in more or less detail to giv
 
 h3. FACT-Finder's (XML) API
 
-The FACT-Finder API is just an HTTP API available in different formats. In particular we use mostly the XML version and in one case JSON. For more information on the API, see the FACT-Finder documentation.
+The FACT-Finder API is just an HTTP API available in different formats. In particular we mostly use the XML version and in one case JSON. For more information on the API, see the FACT-Finder documentation.
 
 h3. The FACT-Finder PHP Framework
 
