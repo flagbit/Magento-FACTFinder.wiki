@@ -57,4 +57,6 @@ One more note on the usage of Handlers. At the moment all Handlers are used as S
 
 h3. Helpers, Blocks, Resource Models
 
-Lastly, we have the code that directly ties into Magento's framework. In most cases these will be the Block classes. The separation of setting up the Facade and retrieving the data allows the rest of the code to fully leverage the framework's ability to send out requests in parallel. We just need to make sure that all Handlers are instantiated 
+Lastly, we have the code that directly ties into Magento's framework. In most cases these will be the Block classes. The separation of setting up the Facade and retrieving the data allows the rest of the code to fully leverage the framework's ability to send out requests in parallel. We just need to make sure that all Handlers are instantiated before the first one is used. This section is mostly about how to achieve that.
+
+In some cases, you only need one Handler, which makes it pretty easy. For example the @Backend@ helper uses a @CheckStatus@ Handler to make sure that FACT-Finder can be queried with the given configuration. And that is the only Handler that will be used within this context. So...
