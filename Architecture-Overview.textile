@@ -44,4 +44,4 @@ The module ships with the following Handlers which all derive from an @Abstract@
 ** @ShoppingCartCampaign@
 * @CheckStatus@
 
-This is the main place to add functionality. If want to add a feature that represents a new way to process data delivered by FACT-Finder, go and add a new Handler class.
+This is the main place to add functionality. If you want to add a feature that represents a new way to process data delivered by FACT-Finder, go and add a new Handler class.
