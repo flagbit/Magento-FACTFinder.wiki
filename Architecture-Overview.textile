@@ -4,12 +4,18 @@ h1. The Big Picture
 
 To get all the blocks and templates within Magento to display all the FACT-Finder data, we use several layers of abstraction in between. In order of increasing abstraction they are:
 
-* FACT-Finder's (XML-)API
+* FACT-Finder's (XML) API
 * *The FACT-Finder PHP Framework*
 * *The Facade Model*
 * *The Handler Models*
 * Helpers, Blocks, Templates, Resource Models
 
+The following sections will describe each of these in more or less detail to give you an overview where you will find which responsibilities.
+
+h2. FACT-Finder's (XML) API
+
+The FACT-Finder API is just an HTTP API available in different formats. In particular we use mostly the XML version and in one case JSON. For more information on the API, see the FACT-Finder documentation.
+
 h2. The FACT-Finder PHP Framework
 
-This is actually a separate library that can be used by any PHP store to ease the integration of FACT-Finder. It provides classes to access FACT-Finders interfaces (predominantly the XML interface) - so-called Adapters - and classes to represent the data that is returned by FACT-Finder. The framework can be found in its "own repository":https://github.com/rudibatt/FACT-Finder-PHP-Framework. We won't go into much detail about it here, so check out that repository (literally) for more information.
+This is actually a separate library that can be used by any PHP store to ease the integration of FACT-Finder. It provides classes to access FACT-Finder's API (predominantly the XML interface) - so-called Adapters - and classes to represent the data that is returned by FACT-Finder. The framework can be found in its "own repository":https://github.com/rudibatt/FACT-Finder-PHP-Framework. We won't go into much detail about it here, so check out that repository (literally) for more information.
