@@ -7,3 +7,4 @@ h1. For Designers and Administrators
 h1. For Developers
 
 [[Developer's FAQ]]
+[[Architecture Overview]]
