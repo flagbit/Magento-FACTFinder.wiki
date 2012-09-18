@@ -10,7 +10,7 @@ To get all the blocks and templates within Magento to display all the FACT-Finde
 * *The FACT-Finder PHP Framework*
 * *The Facade Model*
 * *The Handler Models*
-* Helpers, Blocks, Templates, Resource Models
+* Helpers, Blocks, Resource Models
 
 The following sections will describe each of these in more or less detail to give you an overview where you will find which responsibilities.
 
@@ -30,7 +30,7 @@ Now, this is actually part of the module. Specifically, this refers to the class
 
 h3. The Handler Models
 
-This is the last layer which turns all that FACT-Finder data into objects that can be used by Magento's blocks and templates and so on. Thanks to the Facade's logic for reusing Adapters, there is no direct correlation between Handlers and Adapters. One Handler can use multiple Adapters and one Adapter can be used by multiple Handlers. This way Handlers can group functionality by one purpose, regardless of where the data is supplied by FACT-Finder.
+This is the last layer which turns all that FACT-Finder data into objects that can be used by Magento's blocks and helpers and so on. Thanks to the Facade's logic for reusing Adapters, there is no direct correlation between Handlers and Adapters. One Handler can use multiple Adapters and one Adapter can be used by multiple Handlers. This way Handlers can group functionality by one purpose, regardless of where the data is supplied by FACT-Finder.
 
 The module ships with the following Handlers which all derive from an @Abstract@ Handler:
 
@@ -50,3 +50,11 @@ This is the main place to add functionality. If you want to add a feature that r
 The Handlers are responsible for telling the Facade what they need. That is, which Adapters they need and how they should be configured. To do so, every Handler has to implement the abstract function @configureFacade()@ which is called upon object creation. All configuration logic goes in here. If the Handler needs additional data, to accomplish that, create a new @__construct()@ method that takes the data as an argument, and save it to @private@ or @protected@ member. Make sure that you call @parent::__construct()@ afterward.
 
 In addition the Handler can define some public methods that blocks and resource models can use to retrieve the processed data. In these methods you can get the data from the configured Adapters through the Facade's getters. Handlers never need to talk to Adapters directly.
+
+There is one exception to the rule that all data is taken care of by a Handler. And that is FACT-Finder's tracking system (called SCIC), which is accessed through the framework's @ScicAdapter@. Due to the way this (rather unique) Adapter works at the moment, it did not seem practical to introduce a Handler in this case. However, the @ScicAdapter@ is only used in very restricted places of the module (namely within the @Processor@ and the @Observer@ module whose scopes are very limited).
+
+One more note on the usage of Handlers. At the moment all Handlers are used as Singletons (using Magento's built-in @Mage::getSingleton@). However, there is no strict requirement to do this. So if a new use-case would be easier to implement with multiple instances of a Handler, go ahead and do that.
+
+h3. Helpers, Blocks, Resource Models
+
+Lastly, we have the code that directly ties into Magento's framework. In most cases these will be the Block classes. The separation of setting up the Facade and retrieving the data allows the rest of the code to fully leverage the framework's ability to send out requests in parallel. We just need to make sure that all Handlers are instantiated 
