@@ -1,6 +1,6 @@
 So you want to dive into the module and wonder how all those models tie in together. But you don't want to read through *all* those lines of code to get the gist. That's what this page is for.
 
-h1. The Big Picture
+h3. The Big Picture
 
 To get all the blocks and templates within Magento to display all the FACT-Finder data, we use several layers of abstraction in between. In order of increasing abstraction they are:
 
