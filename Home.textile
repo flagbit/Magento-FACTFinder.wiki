@@ -4,7 +4,7 @@ h1. For Designers and Administrators
 
 [[Customization Guide]]
 
-h1. For Developers
+h1. For Contributors
 
 [[Developer's FAQ]]
 [[Architecture Overview]]
