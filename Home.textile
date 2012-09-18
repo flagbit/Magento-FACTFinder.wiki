@@ -1,6 +1,6 @@
 Welcome to the Magento-FACTFinder wiki!
 
-h1. For Administrators
+h1. For Designers and Administrators
 
 [[Customization Guide]]
 
