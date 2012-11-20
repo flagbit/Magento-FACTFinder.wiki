@@ -35,3 +35,19 @@ Secondly, about the HTML structure you create:
 For keyboard control to work, every suggest item (whatever element type it is) has to have the class @selectable-item@. You should also add an invisible element (@style="display: none;@) with both the @selected@ and the @selectable-item@ classes above all others, so that on displaying the result list, no element is pre-selected.
 Any item with a non-empty title tag will be clickable and the title will be used as the search term. Clicking on an item with an empty or without a title tag will not trigger the search.
 It does not matter which HTML elements you use to build your structure as long as they satisfy the above requirements for classes and title attributes.
+
+h2.  How can campaigns be integrated into Magento? 
+
+To integrate *feedback-campaigns* simply add such block-definition anywhere into the layout:
+
+<pre><code>
+<block type="factfinder/campaign_feedback" before="search.result" name="factfinder.campaign.feedback" 
+  template="factfinder/campaign/feedback.phtml">
+      <action method="setTextNumber"><number>1</number></action>
+</block></code></pre>
+
+With the number-tag you specify which text-number to display. The numbers come from FACT-Finder starting with 1 and should be defined for fix positions in the frontend (for example Text1 above the navigation, Text2 above the result, Text3 under the layer-navigation block etc.).
+
+*Pushed products* are integrated with the same block-type, but it is recommended to create an extra template for pushed products (there is none in the standard module). To fetch the pushed products at the template, you can use @$this->getPushedProductsCollection()@. The number is not necessary in such case but could also be used. See the template @factfinder/campaign/feedback.phtml@ as an example.
+
+*Redirect-campaigns* are handled automatically without any changes at the module or templates. 
