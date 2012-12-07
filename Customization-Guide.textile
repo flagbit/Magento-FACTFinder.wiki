@@ -38,16 +38,15 @@ It does not matter which HTML elements you use to build your structure as long a
 
 h2.  How can campaigns be integrated into Magento? 
 
-To integrate *feedback-campaigns* simply add such block-definition anywhere into the layout:
+To integrate *feedback campaigns*, simply add the following block definition anywhere into the layout:
 
-<pre><code>
-<block type="factfinder/campaign_feedback" before="search.result" name="factfinder.campaign.feedback" 
+<pre><code><block type="factfinder/campaign_feedback" before="search.result" name="factfinder.campaign.feedback" 
   template="factfinder/campaign/feedback.phtml">
-      <action method="setTextNumber"><number>1</number></action>
+    <action method="setTextNumber"><number>1</number></action>
 </block></code></pre>
 
-With the number-tag you specify which text-number to display. The numbers come from FACT-Finder starting with 1 and should be defined for fix positions in the frontend (for example Text1 above the navigation, Text2 above the result, Text3 under the layer-navigation block etc.).
+Use the @number@ tag to specify which feedback to display. The numbers come from FACT-Finder starting with 1 and should correspond to fixed positions in the frontend (for example @1@ above the navigation, @2@ above the result, @3@ below the layer-navigation block etc.).
 
-*Pushed products* are integrated with the same block-type, but it is recommended to create an extra template for pushed products (there is none in the standard module). To fetch the pushed products at the template, you can use @$this->getPushedProductsCollection()@. The number is not necessary in such case but could also be used. See the template @factfinder/campaign/feedback.phtml@ as an example.
+*Pushed products* are integrated with the same block type, but it is recommended to create an dedicated template for pushed products (there is none in the standard module). To fetch pushed products within the template, you can use @$this->getPushedProductsCollection()@. The number is not necessary in this case but could also be used. See the template @factfinder/campaign/feedback.phtml@ as an example.
 
-*Redirect-campaigns* are handled automatically without any changes at the module or templates. 
+*Redirect campaigns* are handled automatically. No changes to the module are necessary.
