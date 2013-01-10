@@ -3,6 +3,7 @@ Welcome to the Magento-FACTFinder wiki!
 h1. For Designers and Administrators
 
 [[Customization Guide]]
+[[Data Export]]
 
 h1. For Contributors
 
