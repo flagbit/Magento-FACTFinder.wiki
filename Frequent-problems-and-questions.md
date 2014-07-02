@@ -1,5 +1,4 @@
 
-
 ## Error "String could not be parsed as XML"
 
 This error ocures if curl does not deliver a proper XML result. This can happen if FACT-Finder is not reachable or does not respond until the time out.
