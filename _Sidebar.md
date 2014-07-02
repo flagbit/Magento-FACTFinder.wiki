@@ -12,7 +12,7 @@
 * [[Integrate Campaigns]]
 * [[Use a different slider]]
 
-### [[Frequent problems and questions]]
+### [[FAQ|Frequent problems and questions]]
 
 
 ***
