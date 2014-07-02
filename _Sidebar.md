@@ -1,4 +1,4 @@
-# [[About FACT-Finder and this extension]]
+[[About FACT-Finder and this extension]]
 
 ## For Magento Developers and Admins
 ### Install and Setup
