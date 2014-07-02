@@ -6,11 +6,13 @@ However the module also has the ability to create a data export. That export can
 
 The placeholders have these meanings:
 
-- {shop-domain}: the address where the Magento start page is reachable - depending on the setup it can be a path and eventually must end with "index.php" (if no rewriting is enabled). Example: `http://foo.com/bar/index.php`
+- {shop-domain}: the address where the Magento start page is reachable - depending on the setup it can be a path (which is used to specify the store) and eventually must end with "index.php" (if no rewriting is enabled). Example: `http://foo.com/en/index.php`. 
 - {password-md5-hash}: to restrict the download, the password md5 hash of the configured FACT-Finder authentication user must be specified at the "key" parameter. This is also the password which is used from the module to authenticate against the FACT-Finder service. 
 - {storeid}: if a export should be done for a store which is not the default store, the store id has to be specified. (The store id is not the store code). If the store is part of the shop-domain (so each store has it's own domain), this is not necessary as well.
 
-It might be important to know, that the export is generated with each request. So there is no static file which is just downloaded but each time the database is requested for the current values. This means that the export can stress the server for the time of the export.
+It is important to know, that the export is generated with each request. So there is no static file which is just downloaded but each time the database is requested for the current values. This means that the export can stress the server for the time of the export.
+
+This is the reason why there will be a lock file for every store named "ffexport_{storeid}.lock" created for every product-export and deleted after the export is finished. If the export crashes no more import is possible for the next two hours (this is the default value which can be changed). If the lock-file is older then two hours, the export starts and the lock-file will be refreshed.
 
 
 ## Which values are exported?
@@ -28,3 +30,22 @@ Also all attributes are added as a separate field, which are defined as "sortabl
 
 Last but no least there is a possibility to explicitly add attributes to the export. In that case they won't be inside the "filterable" or "searchable" attributes field.
 You can do that inside the store-specific configuration.
+
+
+## Delta-Updates
+
+Classic delta updates are not good possible with FACT-Finder, this is why it is possible to make a full export just of the data, that is updated most often: price and stock information. On FACT-Finder end these files can be merged together.
+With the stock information it is also possible to remove records that are not on stock.
+The price-values from the product-export are stored in a different column as the price-values from the price-export, so it's up to the FACT-Finder configuration, which prices are used for filtering and sorting.
+
+With these 3 possible exports to have such an update strategy (for example): 
+- Make a daily full product-export (e.g. 8:00)
+- Every 4 hours make a price export, just some minutes after the full export is finished (e.g. [*/4]:25 => 0:25, 4:25, 8:25 ...)
+- Every 2 hours make a stock export, which is done some minutes after the price import. This one also triggers the index process on FACT-Finder end. (e.g. [*/2]:30 => 0:30, 2:30, 4:30 ...)
+
+Using such a method depends of course on the shop and how often that data really changes. Maybe the product base does not change very often and a full export is only necessary once in a week.
+If exporting prices and stock and the indexing process are fast enough, a hourly updated could also be considered and changes will be live very soon.
+
+The URL to these two other exports are similar to the product export, just with that one different keyword in the URL:
+* `{shop-domain}/factfinder/export/`**price**`?key={password-md5-hash}[&store={storeid}]`
+* {shop-domain}/factfinder/export/`**stock**`?key={password-md5-hash}[&store={storeid}]
