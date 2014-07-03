@@ -22,3 +22,12 @@ _[1]: May be available only in the Magento Community Edition._
 _[2]: You may need to verify your user name and password to start the Magento Connect Manager._
 
 _[3]: In this manual, we assume that the Magento Connect Manager 2.0 is used, which was introduced in version 1.5.0.0 (Community Edition) or 1.10.0.0 (Enterprise Edition). For Magento Connect Manager 1.0, the extension key is the following: `magento-community/Flagbit_Factfinder.`_
+
+
+## Manual download and installing
+
+If a installation is not possible with Magento Connect, it is also possible to download a version from https://github.com/Flagbit/Magento-FACTFinder/tags as a zip archive. This is not a PEAR package as the download-manager expects it. This is why its necessary to unpack it manually into your Magento system.
+
+If you are familiar with [modman](https://github.com/colinmollenhour/modman), it is better to use this tool for installing the module so it is easy to update and remove it.
+
+After such a manual installation you should refresh the configuration cache of Magento and log-out and -in again.
