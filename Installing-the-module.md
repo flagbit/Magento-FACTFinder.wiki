@@ -5,11 +5,15 @@ The download process may easily be handled by the Magento Connection Manager[1],
 `http://connect20.magentocommerce.com/community/Flagbit_Factfinder`
 in Magento Connect and then click on "Install"[3].
 
+![magento connect manager installing the extension](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/installing-connect-init.png)
+
 Magento will now connect to the Magento Connect server, and lists all modules necessary for the installation. Normally a display window as shown above will appear. The version numbers may differ with current changes. If you then select "Proceed", the Magento Connect Manager will start downloading the necessary files and subsequently will perform the installation.
 
 To avoid problems in carrying out this step, the web server needs sufficient write permissions to the Magento folders. If the message "Warning: Your Magento folder does not have sufficient write permissions." is displayed at the top of the form, please verify your settings or contact your system administrator, if needed.
 
 The Magento Connect Manager now proceeds to the bottom of the page and shows a protocol of the downloading or installation process. The following screenshot shows an example of a successful installation.
+
+![magento connect manager console](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/installing-connect-console.png)
 
 If the installation is displayed as having been successful, then the installation process via Magento Connect was successful, and you may return to Magento’s administration interface.
 
