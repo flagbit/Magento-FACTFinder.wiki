@@ -38,7 +38,7 @@ Classic delta updates are not good possible with FACT-Finder, this is why it is 
 With the stock information it is also possible to remove records that are not on stock.
 The price-values from the product-export are stored in a different column as the price-values from the price-export, so it's up to the FACT-Finder configuration, which prices are used for filtering and sorting.
 
-With these 3 possible exports to have such an update strategy (for example): 
+With these 3 possible exports it's possible to make update strategies like the following: 
 - Make a daily full product-export (e.g. 8:00)
 - Every 4 hours make a price export, just some minutes after the full export is finished (e.g. [*/4]:25 => 0:25, 4:25, 8:25 ...)
 - Every 2 hours make a stock export, which is done some minutes after the price import. This one also triggers the index process on FACT-Finder end. (e.g. [*/2]:30 => 0:30, 2:30, 4:30 ...)
@@ -48,4 +48,4 @@ If exporting prices and stock and the indexing process are fast enough, a hourly
 
 The URL to these two other exports are similar to the product export, just with that one different keyword in the URL:
 * `{shop-domain}/factfinder/export/`**price**`?key={password-md5-hash}[&store={storeid}]`
-* {shop-domain}/factfinder/export/`**stock**`?key={password-md5-hash}[&store={storeid}]
+* `{shop-domain}/factfinder/export/`**stock**`?key={password-md5-hash}[&store={storeid}]`
