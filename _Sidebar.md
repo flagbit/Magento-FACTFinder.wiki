@@ -5,6 +5,7 @@
 * [[Installing the module]]
 * [[Configuration]]
 * [[Data Export]]
+* [[Setup Cronjob]]
 
 ### Customizing
 * [[Adding functionality]]
@@ -24,7 +25,16 @@
 * [[Architecture Overview]]
 
 ### Implementation Details
+* [[Data Export]]
 * [[Search]]
+* [[Suggest]]
+* [[Faceted Navigation]]
 * [[Tracking]]
 * [[Campaigns]]
 * [[Recommendation Engine]]
+* [[Tag Cloud]]
+
+### Special Features
+* [[Secondary Search]]
+* [[Fallback]]
+* [[Mobile API Support]]
