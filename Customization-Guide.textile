@@ -1,4 +1,0 @@
-* [[Adding functionality]]
-* [[Customize Suggest]]
-* [[Integrate Campaigns]]
-* [[Use a different slider]]
