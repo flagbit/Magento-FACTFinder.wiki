@@ -1,14 +1,14 @@
-After returning to the admin interface, you need to configure the FACT-Finder module for service by switching to the Magento configuration interface, which may be found in the menu under System -> Configuration [4].
+After returning to the admin interface, you need to configure the FACT-Finder extension for service by switching to the Magento configuration interface, which may be found in the menu under System -> Configuration <sup>*1</sup>.
 
-A new item has been added within the configuration area to the catalogue section in the menu on the left side of the window. After choosing the FACT-Finder tab in the catalogue section, the following window will be displayed [5].
+A new item has been added within the configuration area to the catalogue section in the menu on the left side of the window. After choosing the FACT-Finder tab in the catalogue section, the following window will be displayed <sup>*2</sup>.
 
 ![image:accessing magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-overview.png)
 
 Each of the options shown will be treated separately in the following section. After all options have been properly set, save the configuration by clicking on “Save Config” in the upper right corner of the form.
 
-_[4]: During installation, the module adds new access rights to the system. If the configuration utility or the FACT-Finder area within the utility are not displayed, you may need to log out and log back into the admin interface, because the system reloads the configuration data during the login process._
+_\*1: During installation, the extension adds new access rights to the system. If the configuration utility or the FACT-Finder area within the utility are not displayed, you may need to log out and log back into the admin interface, because the system reloads the configuration data during the login process._
 
-_[5]: Depending on the settings, the option group “General Settings” may be closed. Open the option group by clicking on the green bar._
+_\*2: Depending on the settings, the option group “General Settings” may be closed. Open the option group by clicking on the green bar._
 
 
 ## Using the new options
@@ -20,15 +20,15 @@ At this point, the installation has already been completed; you may now take adv
 ![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-access.png)
 
 #### Enabled
-Shows whether the FACT-Finder module is currently active or not. With multi-store systems, it may be activated for certain areas and deactivated in others. When enabling the module, a basic module test will be performed, such as checks regarding incompatibilities with other modules.
+Shows whether the FACT-Finder extension is currently active or not. With multi-store systems, it may be activated for certain areas and deactivated in others. When enabling the extension, a basic test will be performed, such as checks regarding incompatibilities with other extensions.
 
-#### Server URL [6]
+#### Server URL <sup>*3</sup>
 URL of the FACT-Finder server, for example "magento.fact-finder.de".
 
-#### Server Port [6]
+#### Server Port <sup>*3</sup>
 Server port of the FACT-Finder server, such as "80" (which is the default for the most FACT-Finder instances)
 
-#### Context Name [6]
+#### Context Name <sup>*3</sup>
 Search context for the current shop. Each store view normally has its own search context.
 
 #### User Name
@@ -56,7 +56,7 @@ Security key for transmissions between the web server and the FACT-Finder server
 #### Advanced Authentication Postfix
 Second security key for transmissions similar to the prefix.
 
-_[6]: If you get only a URL as access data, the most data can be extracted from there. For example you get `http://example.fact-finder.com:8081/yourshopname/Management.ff` then the **Server-URL** is "example.fact-finder.com", **Server-Port** is "8081" (if none is specified it's "80") and the **Context name** is "yourshopname"_
+_\*3: If you get only a URL as access data, the most data can be extracted from there. For example you get `http://example.fact-finder.com:8081/yourshopname/Management.ff` then the **Server-URL** is "example.fact-finder.com", **Server-Port** is "8081" (if none is specified it's "80") and the **Context name** is "yourshopname"_
 
 
 ### Fallback Configuration
@@ -67,7 +67,7 @@ _[6]: If you get only a URL as access data, the most data can be extracted from 
 If this option is activated, the Magento built-in search will be used as soon as FACT-Finder is not reachable after 3 attempts within a minute. This option should only be activated if the built-in search works.
 
 #### Minutes before next attempt
-This options specifies amount of time that has to be passed, after the module will try to contact FACT-Finder again.
+This options specifies amount of time that has to be passed, after the extension will try to contact FACT-Finder again.
 
 
 ### Export Configuration
@@ -94,10 +94,19 @@ Similar to the "cart" events this option determines whether the sold products in
 WARNING: For the transmission of products sold to FACT-Finder, the Magento-CronJob mechanism must be working. In the following, you will find an explanation of how to install it.
 
 #### Attributes
-At the Store View level it is possible to add certain attributes to the export. Please be careful with deleting them again as the FACT-Finder might not work any more. To handle that it is necessary to reconfigure the FACT-Finder field settings.
+At the Store View level it is possible to add certain attributes to the export. This can be used to export attributes that are not configured for search, facets or sorting.
+
+Please be careful with deleting them again as the FACT-Finder might not work any more. To handle that it is necessary to reconfigure the FACT-Finder field settings.
+
+#### _Export_
+At the end of the Export Configuration section you'll find a direct link to the export. Clicking it will cause the browser to display the export inside the browser tab which is not wished normally.
+
+To get the URL please right-click the link and copy the URL or select "save target as.." to download the file on your computer.
 
 
 ### General Config Data
+
+![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-details.png)
 
 #### Product Identifier
 Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static.
@@ -113,7 +122,31 @@ This option must also be enabled if secondary channels need to be considered for
 It's possible to define internal IP addresses. Search requests from these IPs will be logged as "internal" requests, which causes the optimization to ignore such requests and the logfile analysis can also differ between these types.
 
 #### Debug Log
-If enabled a logfile will be written from the extension.
+If enabled the logfile `var/log/factfinder.log` will be written from the extension.
 
 
-//... work in progress...
+### Module Selection
+At this section it's possible to activate and deactivate the single modules of FACT-Finder respectively use FACT-Finder to replace certain functionalities in the shop. Only the licensed modules should be activated - the others should not work anyway. Enabling unlicensed options that might work anyway may cause additional costs.
+
+![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-modules.png)
+
+#### Suggest Functionality
+Specifies whether JavaScript should be sent to FACT-Finder directly, or via the web server, to get keyword suggestions.
+
+#### Campaign Functionality
+Enables campaigns for searchresult-, product- and cart-campaigns.
+
+#### After Search Navigation Functionality
+Enables the ASN / facet functionality in the search.
+
+#### Layered Navigation
+If enabled FACT-Finder will be used for the catalog listing. It is necessary to have the ASN functionality enabled, otherwise there won't be any facets on the category pages.
+
+#### Product upselling
+Uses the FACT-Finder recommendation engine to replace the upselling feature of Magento.
+
+#### Product cross-selling
+Uses the FACT-Finder recommendation engine.
+
+#### Tagcloud
+Replaces the generated "search-terms" of Magento with the data from the FACT-Finder tagcloud.
