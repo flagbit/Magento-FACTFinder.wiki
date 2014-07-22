@@ -1,0 +1,3 @@
+If checkout-tracking should be done from the extension, it is necessary to activate the cronjob at Magento so these data is transferred to FACT-Finder.
+
+At the FAQ you'll find the [information how to set the cronjob](https://github.com/Flagbit/Magento-FACTFinder/wiki/Frequent-problems-and-questions#how-do-i-have-to-set-the-cron-job-in-order-to-activate-order-tracking) and more information about why this is necessary can be found in the Tracking article describing the [details about cart- and checkout-tracking implementation](https://github.com/Flagbit/Magento-FACTFinder/wiki/Tracking#cart-and-checkout).
