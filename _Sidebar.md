@@ -1,30 +1,32 @@
+<!-- when changing, please also update the content structure at the main page -->
+
 [[About FACT-Finder and this extension]]
 
-## For Magento Developers and Admins
-### Install and Setup
+### For Magento Developers and Admins
+#### Install and Setup
 * [[Installing the module]]
 * [[Configuration]]
 * [[Data Export]]
 * [[Setup Cronjob]]
 
-### Customizing
+#### Customizing
 * [[Adding functionality]]
 * [[Customize Suggest]]
 * [[Integrate Campaigns]]
 * [[Use a different slider]]
 
-### [[FAQ|Frequent problems and questions]]
+#### [[FAQ|Frequent problems and questions]]
 
 
 ***
 
 
-## For Contributors
-### General
+### For Contributors
+#### General
 * [[Development process]]
 * [[Architecture Overview]]
 
-### Implementation Details
+#### Implementation Details
 * [[Data Export Impl.]]
 * [[Search]]
 * [[Suggest]]
@@ -34,7 +36,7 @@
 * [[Recommendation Engine]]
 * [[Tag Cloud]]
 
-### Special Features
+#### Special Features
 * [[Secondary Search]]
 * [[Fallback]]
 * [[Mobile API Support]]
