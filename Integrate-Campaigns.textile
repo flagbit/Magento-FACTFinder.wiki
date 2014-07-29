@@ -1,3 +1,7 @@
+*Redirect campaigns* are handled automatically. No changes to the module are necessary.
+
+All campaign types which need a representation at the page (html/design etc.) need to be customized before using them. As a default we added very rudimentary pages that should show how a campaign block might work in general.
+This applies to the following types:
 
 To integrate *feedback campaigns*, simply add the following block definition anywhere into the layout:
 
@@ -8,6 +12,29 @@ To integrate *feedback campaigns*, simply add the following block definition any
 
 Use the @number@ tag to specify which feedback to display. The numbers come from FACT-Finder starting with 1 and should correspond to fixed positions in the frontend (for example @1@ above the navigation, @2@ above the result, @3@ below the layer-navigation block etc.).
 
-*Pushed products* are integrated with the same block type, but it is recommended to create an dedicated template for pushed products (there is none in the standard module). To fetch pushed products within the template, you can use @$this->getPushedProductsCollection()@. The number is not necessary in this case but could also be used. See the template @factfinder/campaign/feedback.phtml@ as an example.
+Feedback campaigns with a different template are also possible at product detail page and the cart overview pages:
 
-*Redirect campaigns* are handled automatically. No changes to the module are necessary.
+<pre><code><block type="factfinder/campaign_product_feedback" before="product.info" name="factfinder.campaign.feedback" template="factfinder/campaign/product/feedback.phtml" /></code></pre>
+
+<pre><code><block type="factfinder/campaign_cart_feedback" before="-" name="factfinder.campaign.feedback" template="factfinder/campaign/cart/feedback.phtml" /></code></pre>
+
+---
+
+For *advisory campaigns* it is very similar, except of there are no parameters to set. This is the layout definition for the general advisory campaign:
+
+<pre><code><block type="factfinder/campaign_advisory" after="factfinder.campaign.feedback" name="factfinder.campaign.advisory" template="factfinder/campaign/advisory.phtml" /></code></pre>
+
+It is also possible to display advisory campaigns on product detail pages:
+
+<pre><code><block type="factfinder/campaign_product_advisory" before="product.info" name="factfinder.campaign.advisory" template="factfinder/campaign/product/advisory.phtml" /></code></pre>
+
+..and at the cart overview page:
+
+<code><pre><block type="factfinder/campaign_cart_advisory" before="-" name="factfinder.campaign.advisory" template="factfinder/campaign/cart/advisory.phtml" /></code></pre>
+
+Just have a look at the [layout/factfinder.xml](https://github.com/Flagbit/Magento-FACTFinder/blob/master/src/app/design/frontend/base/default/layout/factfinder.xml) to see all examples and how they are referenced with the other blocks of Magento.
+
+---
+
+*Pushed products* are integrated with the same block type as feedback campaigns, but it is recommended to create an dedicated template for pushed products (there is none in the standard module). To fetch pushed products within the template, you can use @$this->getPushedProductsCollection()@. The number is not necessary in this case but could also be used. See the template @factfinder/campaign/feedback.phtml@ as an example.
+
