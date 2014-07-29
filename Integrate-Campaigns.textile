@@ -5,32 +5,59 @@ This applies to the following types:
 
 To integrate *feedback campaigns*, simply add the following block definition anywhere into the layout:
 
-<pre><code><block type="factfinder/campaign_feedback" before="search.result" name="factfinder.campaign.feedback" 
+<pre><code><block 
+  type="factfinder/campaign_feedback"
+  before="search.result"
+  name="factfinder.campaign.feedback" 
   template="factfinder/campaign/feedback.phtml">
-    <action method="setTextNumber"><number>1</number></action>
+
+    <action method="setTextNumber">
+        <number>1</number>
+    </action>
+
 </block></code></pre>
 
 Use the @number@ tag to specify which feedback to display. The numbers come from FACT-Finder starting with 1 and should correspond to fixed positions in the frontend (for example @1@ above the navigation, @2@ above the result, @3@ below the layer-navigation block etc.).
 
 Feedback campaigns with a different template are also possible at product detail page and the cart overview pages:
 
-<pre><code><block type="factfinder/campaign_product_feedback" before="product.info" name="factfinder.campaign.feedback" template="factfinder/campaign/product/feedback.phtml" /></code></pre>
+<pre><code><block
+  type="factfinder/campaign_product_feedback"
+  before="product.info"
+  name="factfinder.campaign.feedback"
+  template="factfinder/campaign/product/feedback.phtml" /></code></pre>
 
-<pre><code><block type="factfinder/campaign_cart_feedback" before="-" name="factfinder.campaign.feedback" template="factfinder/campaign/cart/feedback.phtml" /></code></pre>
+<pre><code><block
+  type="factfinder/campaign_cart_feedback"
+  before="-"
+  name="factfinder.campaign.feedback"
+  template="factfinder/campaign/cart/feedback.phtml" /></code></pre>
 
 ---
 
 For *advisory campaigns* it is very similar, except of there are no parameters to set. This is the layout definition for the general advisory campaign:
 
-<pre><code><block type="factfinder/campaign_advisory" after="factfinder.campaign.feedback" name="factfinder.campaign.advisory" template="factfinder/campaign/advisory.phtml" /></code></pre>
+<pre><code><block
+  type="factfinder/campaign_advisory"
+  after="factfinder.campaign.feedback"
+  name="factfinder.campaign.advisory"
+  template="factfinder/campaign/advisory.phtml" /></code></pre>
 
 It is also possible to display advisory campaigns on product detail pages:
 
-<pre><code><block type="factfinder/campaign_product_advisory" before="product.info" name="factfinder.campaign.advisory" template="factfinder/campaign/product/advisory.phtml" /></code></pre>
+<pre><code><block
+  type="factfinder/campaign_product_advisory"
+  before="product.info"
+  name="factfinder.campaign.advisory"
+  template="factfinder/campaign/product/advisory.phtml" /></code></pre>
 
 ..and at the cart overview page:
 
-<code><pre><block type="factfinder/campaign_cart_advisory" before="-" name="factfinder.campaign.advisory" template="factfinder/campaign/cart/advisory.phtml" /></code></pre>
+<pre><code><block
+  type="factfinder/campaign_cart_advisory"
+  before="-"
+  name="factfinder.campaign.advisory"
+  template="factfinder/campaign/cart/advisory.phtml" /></code></pre>
 
 Just have a look at the [layout/factfinder.xml](https://github.com/Flagbit/Magento-FACTFinder/blob/master/src/app/design/frontend/base/default/layout/factfinder.xml) to see all examples and how they are referenced with the other blocks of Magento.
 
