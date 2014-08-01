@@ -11,6 +11,6 @@ If you are not yet a FACT-Finder customer, we would like to invite you to a free
 FACT-Finder’s Magento extension makes integrating FACT-Finder into your Magento-based online shop very easy. It takes just a few steps to automatically download and install the module from the Magento Connect download area. This document will help you implement FACT-Finder’s numerous search features, including features specific to the FACT-Finder Magento module, quickly and easily.
 
 The FACT-Finder module has been developed and tested for all Magento versions, including:
-* Community Edition 1.4.2.0 +
-* Professional Edition 1.9.0.0 +
-* Enterprise Edition 1.9.0.0 +
+* Community Edition 1.4.2 - 1.8
+* Professional Edition 1.9 +
+* Enterprise Edition 1.9 +
