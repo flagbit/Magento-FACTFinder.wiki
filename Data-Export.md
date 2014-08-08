@@ -29,8 +29,7 @@ Additionally all system attributes are exported as a separate csv field. Normall
 Also all attributes are added as a separate field, which are defined as "sortable".
 
 Last but no least there is a possibility to explicitly add attributes to the export. In that case they won't be inside the "filterable" or "searchable" attributes field.
-You can do that inside the store-specific configuration.
-
+[You can do that setting inside the store-specific configuration.](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#export-configuration)
 
 ## Delta-Updates
 
