@@ -22,6 +22,9 @@ At this point, the installation has already been completed; you may now take adv
 #### Enabled
 Shows whether the FACT-Finder extension is currently active or not. With multi-store systems, it may be activated for certain areas and deactivated in others. When enabling the extension, a basic test will be performed, such as checks regarding incompatibilities with other extensions.
 
+Attention: Problems with enabling the extensions may not only arise because of an false configuration but also if the configured FACT-Finder is not set up properly. Please get in touch with your technical contact at Omikron to let him check the settings of the according FACT-Finder.
+The most common problem is a missing data feed at FACT-Finder, however it is possible to do an export with the extension even if that "Enabled" flag is not activated.
+
 #### Server URL <sup>*3</sup>
 URL of the FACT-Finder server, for example "magento.fact-finder.de".
 
