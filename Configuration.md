@@ -127,15 +127,21 @@ This is the link which should be configured in FACT-Finder as import url. To get
 
 ![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-details.png)
 
-#### Product Identifier
-Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static.
-
-#### Redirect to product details page for single results
-If enabled there won't be a search result with one product any more. Instead the extension will redirect to the details page.
-
 #### Use Proxy for Suggest
 By default (if this option is not enabled) the browser of the user will connect directly to the FACT-Finder service to fetch the suggest results. However if this makes problems (e.g. the FACT-Finder service is only reachable from the shop-server) the proxy can be enabled. In this case the Suggest requests will be sent to the shop server which redirects them to FACT-Finder.
 This option must also be enabled if secondary channels need to be considered for Suggest results, as the proxy merges the two suggest results.
+
+#### Product Identifier
+Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static.
+
+#### Campaigns Product Identifier
+Since FACT-Finder 6.10 it is possible to set different identifiers for search, campaigns and tracking. Please ensure that you have the same mapping in the FACT-Finder import.
+
+#### Tracking Product Identifier
+Since FACT-Finder 6.10 it is possible to set different identifiers for search, campaigns and tracking. Please ensure that you have the same mapping in the FACT-Finder import.
+
+#### Redirect to product details page for single results
+If enabled there won't be a search result with one product any more. Instead the extension will redirect to the details page. **This only works if the ArticleNumberSearch is enabled in FACT-Finder.**
 
 #### Internal IPs
 It's possible to define internal IP addresses. Search requests from these IPs will be logged as "internal" requests, which causes the optimization to ignore such requests and the logfile analysis can also differ between these types.
