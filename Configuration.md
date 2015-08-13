@@ -98,15 +98,28 @@ Similar to the "cart" events this option determines whether the sold products in
 WARNING: For the transmission of products sold to FACT-Finder, the Magento-CronJob mechanism must be working. In the following, you will find an explanation of how to install it.
 
 #### Attributes
-At the Store View level it is possible to add certain attributes to the export. This can be used to export attributes that are not configured for search, facets or sorting.
+At the Store View level (also on global) it is possible to add certain attributes to the export. This can be used to export attributes that are not configured for search, facets or sorting.
 
-Please be careful with deleting them again as the FACT-Finder might not work any more. To handle that it is necessary to reconfigure the FACT-Finder field settings.
+Please be careful with deleting them again as the FACT-Finder might not work any more. To handle that it is necessary to reconfigure the FACT-Finder field settings. 128 fields are the limit on FACT-Finder side.
+
+#### Remove html entities and tags
+Like the title said it already. With that option you can strip html entities and tags from attribute labels and values.
 
 #### _Export_
-At the end of the Export Configuration section you'll find a direct link to the export. Clicking it will cause the browser to display the export inside the browser tab which is not wished normally.
+At the end of the Export Configuration section you'll find a couple of links.
 
-To get the URL please right-click the link and copy the URL or select "save target as.." to download the file on your computer.
+##### Trigger Realtime Export (deprecated)
+Clicking it will cause the browser to display the export inside the browser tab which is not wished normally. Also the export is generated in realtime which can take a long time depending on the amount of products. 
 
+To get the URL please right-click the link and copy the URL.
+
+##### Download Last Pre-Generated Export
+A click on that link will offer you a download of the last export for the selected store.
+**This link is only visible if there was already an export of the current selected store.**
+
+##### Export Link for FACT-Finder Wizard
+This is the link which should be configured in FACT-Finder as import url.
+**This link is only visible if there was already an export of the current selected store. **
 
 ### General Config Data
 
