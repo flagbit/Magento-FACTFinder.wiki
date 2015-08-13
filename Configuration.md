@@ -17,7 +17,7 @@ At this point, the installation has already been completed; you may now take adv
 
 ### Access Data
 
-![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-access.png)
+![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-access.png)
 
 #### Enabled
 Shows whether the FACT-Finder extension is currently active or not. With multi-store systems, it may be activated for certain areas and deactivated in others. When enabling the extension, a basic test will be performed, such as checks regarding incompatibilities with other extensions.
