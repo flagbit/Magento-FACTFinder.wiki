@@ -127,6 +127,9 @@ This is the link which should be configured in FACT-Finder as import url. To get
 
 ![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-details.png)
 
+#### Enable Personalization (>= 7.0)
+Since FACT-Finder 7.0 it is possible to get personalized search results. To get those, you have to set this flag to "yes". It will send session based data to FACT-Finder on customer login and every search request. All data is hashed and not sent as a clear text.
+
 #### Use Proxy for Suggest
 By default (if this option is not enabled) the browser of the user will connect directly to the FACT-Finder service to fetch the suggest results. However if this makes problems (e.g. the FACT-Finder service is only reachable from the shop-server) the proxy can be enabled. In this case the Suggest requests will be sent to the shop server which redirects them to FACT-Finder.
 This option must also be enabled if secondary channels need to be considered for Suggest results, as the proxy merges the two suggest results.
@@ -136,6 +139,9 @@ Determines whether the entity id or the SKU is used to load the products from th
 
 #### Campaigns Product Identifier
 Since FACT-Finder 6.10 it is possible to set different identifiers for search, campaigns and tracking. Please ensure that you have the same mapping in the FACT-Finder import.
+
+#### Enable campaigns on product page
+With that flag you can decide whether campaigns should be shown on product detail page or not.
 
 #### Tracking Product Identifier
 Since FACT-Finder 6.10 it is possible to set different identifiers for search, campaigns and tracking. Please ensure that you have the same mapping in the FACT-Finder import.
