@@ -31,6 +31,9 @@ URL of the FACT-Finder server, for example "magento.fact-finder.de".
 #### Server Port <sup>*3</sup>
 Server port of the FACT-Finder server, such as "80" (which is the default for the most FACT-Finder instances)
 
+#### Protocol
+Protocol of the Tomcat server (http is the default for the most Tomcat instances)
+
 #### Context Name <sup>*3</sup>
 Search context for the current shop. Each store view normally has its own search context.
 
