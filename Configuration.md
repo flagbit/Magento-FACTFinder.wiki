@@ -76,7 +76,7 @@ This option should only be activated if the built-in search works.
 
 ### Export Configuration
 
-![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-export.png)
+![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-export.png)
 
 #### Export Images and Deeplinks
 Determines whether images or deeplinks should be determined during the export and whether they should be transferred to FACT-Finder. This allows the automatic completion to display images and direct links to the results of the current search during the entry. However, this option may lead to a higher use of the server’s capacity during the export.
@@ -110,7 +110,7 @@ To get the URL please right-click the link and copy the URL or select "save targ
 
 ### General Config Data
 
-![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-details.png)
+![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-details.png)
 
 #### Product Identifier
 Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static.
@@ -132,7 +132,7 @@ If enabled the logfile `var/log/factfinder.log` will be written from the extensi
 ### Module Selection
 At this section it's possible to activate and deactivate the single modules of FACT-Finder respectively use FACT-Finder to replace certain functionalities in the shop. Only the licensed modules should be activated - the others should not work anyway. Enabling unlicensed options that might work anyway may cause additional costs.
 
-![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-modules.png)
+![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-modules.png)
 
 #### Suggest Functionality
 Specifies whether JavaScript should be sent to FACT-Finder directly, or via the web server, to get keyword suggestions.
