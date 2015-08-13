@@ -115,10 +115,12 @@ To get the URL please right-click the link and copy the URL.
 
 ##### Download Last Pre-Generated Export
 A click on that link will offer you a download of the last export for the selected store.
+
 **This link is only visible if there was already an export of the current selected store.**
 
 ##### Export Link for FACT-Finder Wizard
 This is the link which should be configured in FACT-Finder as import url.
+
 **This link is only visible if there was already an export of the current selected store.**
 
 ### General Config Data
