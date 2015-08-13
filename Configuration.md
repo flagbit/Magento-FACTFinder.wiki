@@ -108,17 +108,17 @@ Like the title said it already. With that option you can strip html entities and
 #### _Export_
 At the end of the Export Configuration section you'll find a couple of links.
 
-##### Trigger Realtime Export (deprecated)
+##### - Trigger Realtime Export (deprecated)
 Clicking it will cause the browser to display the export inside the browser tab which is not wished normally. Also the export is generated in realtime which can take a long time depending on the amount of products. 
 
 To get the URL please right-click the link and copy the URL.
 
-##### Download Last Pre-Generated Export
+##### - Download Last Pre-Generated Export
 A click on that link will offer you a download of the last export for the selected store.
 
 **This link is only visible if there was already an export of the current selected store.**
 
-##### Export Link for FACT-Finder Wizard
+##### - Export Link for FACT-Finder Wizard
 This is the link which should be configured in FACT-Finder as import url. To get the URL please right-click the link and copy the URL.
 
 **This link is only visible if there was already an export of the current selected store.**
