@@ -70,7 +70,9 @@ _\*3: If you get only a URL as access data, the most data can be extracted from 
 ![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-fallback.png)
 
 #### Use Fallback
-If this option is activated, the Magento built-in search will be used as soon as FACT-Finder is not reachable. It is request based which means that on every search request magento checks the connectivity to FACT-Finder and if it is not reachable it shows magento's built-in search. There's no time limit like in previous versions of this module. This option should only be activated if the built-in search works.
+If this option is activated, the Magento built-in search will be used as soon as FACT-Finder is not reachable. It is request based which means that on every search request magento checks the connectivity to FACT-Finder and if it is not reachable it shows magento's built-in search. There's no time limit like in previous versions of this module.
+
+This option should only be activated if the built-in search works.
 
 ### Export Configuration
 
