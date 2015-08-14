@@ -24,6 +24,7 @@ These five fields are exported all the time:
 - `category` (the category path of the product in the format FACT-Finder expects it)
 - `filterable_attributes` (a collection with all attributes that are defined as "filterable". The attributes are formatted in a certain key-value format as FACT-Finder expects it)
 - `searchable_attributes` (a collection with all attribute values that are defined as "searchable". The values are simply separated by space)
+- `numerical_attributes` (a collection with all attributes that has the input type "price")
 
 Additionally all system attributes are exported as a separate csv field. Normally this are attributes like "name", "price", "description" etc.
 Also all attributes are added as a separate field, which are defined as "sortable".
