@@ -161,23 +161,23 @@ At this section it's possible to activate and deactivate the single modules of F
 
 ![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-modules.png)
 
-#### Suggest Functionality
-Specifies whether JavaScript should be sent to FACT-Finder directly, or via the web server, to get keyword suggestions.
-
-#### Campaign Functionality
-Enables campaigns for searchresult-, product- and cart-campaigns.
-
-#### After Search Navigation Functionality
+#### After Search Navigation
 Enables the ASN / facet functionality in the search.
 
-#### Layered Navigation
+#### Navigation
 If enabled FACT-Finder will be used for the catalog listing. It is necessary to have the ASN functionality enabled, otherwise there won't be any facets on the category pages.
 
-#### Product upselling
-Uses the FACT-Finder recommendation engine to replace the upselling feature of Magento.
+#### Suggest
+Specifies whether JavaScript should be sent to FACT-Finder directly, or via the web server, to get keyword suggestions.
 
-#### Product cross-selling
-Uses the FACT-Finder recommendation engine.
+#### Recommendation
+Uses the FACT-Finder recommendation engine to replace the upselling and crossselling feature of Magento.
 
-#### Tagcloud
+#### Tag Cloud
 Replaces the generated "search-terms" of Magento with the data from the FACT-Finder tagcloud.
+
+#### Tracking
+Uses the FACT-Finder tracking engine to generate better search & recommendation results.
+
+#### Campaigns
+Enables campaigns for searchresult-, product- and cart-campaigns.
