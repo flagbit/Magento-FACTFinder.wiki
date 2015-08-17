@@ -12,10 +12,10 @@ The placeholders have these meanings:
 
 Since version 4.0 we recommend to set up the product export as a cronjob. There are two ways to do that:
 
-### Magento Cronjob
+#### Magento Cronjob
 This method is only suggested for a product catalog with <= 10000 products. The module comes with an standard magento cronjob which can be enabled in the backend under "System -> Configuration -> FACT-Finder -> FACT-Finder Cron Export Settings"
 
-### System Cronjob
+#### System Cronjob
 Our suggest is always (if your server provider allows it) to setup the product export through a system cronjob. With that method you can export large amounts of products without influencing magento's performance and delaying other cronjobs. For that we provide a cli script in magento's shell folder.
 
 Example:
