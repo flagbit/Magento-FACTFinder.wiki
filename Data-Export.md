@@ -19,6 +19,7 @@ This method is only suggested for a product catalog with <= 10000 products. The 
 Our suggest is always (if your server provider allows it) to setup the product export through a system cronjob. With that method you can export large amounts of products without influencing magento's performance and delaying other cronjobs. For that we provide a cli script in magento's shell folder.
 
 Example:
+
 `50 1 * * *      cd /var/www/htdocs/shell && /usr/bin/php factfinder.php --exportAll > /dev/null` 
 
 There will be a lock file for every store named "ffexport_{storeid}.lock" created for every product-export and deleted after the export is finished. If the export crashes no more import is possible for the next two hours (this is the default value which can be changed). If the lock-file is older then two hours, the export starts and the lock-file will be refreshed.
