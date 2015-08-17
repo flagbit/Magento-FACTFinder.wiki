@@ -21,7 +21,7 @@ Our suggest is always (if your server provider allows it) to setup the product e
 Example:
 `50 1 * * *      cd /var/www/htdocs/shell && /usr/bin/php factfinder.php --exportAll > /dev/null` 
 
-This is the reason why there will be a lock file for every store named "ffexport_{storeid}.lock" created for every product-export and deleted after the export is finished. If the export crashes no more import is possible for the next two hours (this is the default value which can be changed). If the lock-file is older then two hours, the export starts and the lock-file will be refreshed.
+There will be a lock file for every store named "ffexport_{storeid}.lock" created for every product-export and deleted after the export is finished. If the export crashes no more import is possible for the next two hours (this is the default value which can be changed). If the lock-file is older then two hours, the export starts and the lock-file will be refreshed.
 
 
 ## Which values are exported?
