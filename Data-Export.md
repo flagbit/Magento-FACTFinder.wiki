@@ -10,7 +10,16 @@ The placeholders have these meanings:
 - {password-md5-hash}: to restrict the download, the password md5 hash of the configured FACT-Finder authentication user must be specified at the "key" parameter. This is also the password which is used from the module to authenticate against the FACT-Finder service. 
 - {storeid}: if a export should be done for a store which is not the default store, the store id has to be specified. (The store id is not the store code). If the store is part of the shop-domain (so each store has it's own domain), this is not necessary as well.
 
-It is important to know, that the export is generated with each request. So there is no static file which is just downloaded but each time the database is requested for the current values. This means that the export can stress the server for the time of the export.
+Since version 4.0 we recommend to set up the product export as a cronjob. There are two ways to do that:
+
+### Magento Cronjob
+This method is only suggested for a product catalog with <= 10000 products. The module comes with an standard magento cronjob which can be enabled in the backend under "System -> Configuration -> FACT-Finder -> FACT-Finder Cron Export Settings"
+
+### System Cronjob
+Our suggest is always (if your server provider allows it) to setup the product export through a system cronjob. With that method you can export large amounts of products without influencing magento's performance and delaying other cronjobs. For that we provide a cli script in magento's shell folder.
+
+Example:
+`50 1 * * *      cd /var/www/htdocs/shell && /usr/bin/php factfinder.php --exportAll > /dev/null` 
 
 This is the reason why there will be a lock file for every store named "ffexport_{storeid}.lock" created for every product-export and deleted after the export is finished. If the export crashes no more import is possible for the next two hours (this is the default value which can be changed). If the lock-file is older then two hours, the export starts and the lock-file will be refreshed.
 
