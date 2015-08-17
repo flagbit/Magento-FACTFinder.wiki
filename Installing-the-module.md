@@ -31,3 +31,7 @@ If a installation is not possible with Magento Connect, it is also possible to d
 If you are familiar with [modman](https://github.com/colinmollenhour/modman), it is better to use this tool for installing the module so it is easy to update and remove it.
 
 After such a manual installation you should refresh the configuration cache of Magento and log-out and -in again.
+
+
+## Upgrading from < 4.0
+There is not much to do to upgrade to >= 4.0. Ensure that you delete all module related files on your webserver first. Then copy over the current version and clean your magento cache.
