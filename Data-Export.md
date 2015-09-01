@@ -27,7 +27,7 @@ There will be a lock file for every store named "ffexport_{storeid}.lock" create
 #### File location on server
 
 Physically export files are located under `/{magento/path}/var/factfinder` directory. 
-The names have the following template: `store_{store-id}_{export-type}.csv`, e.g. `store_1_products.csv` or `store_8_price.csv`.
+The names have the following template: `store_{store-id}_{export-type}.csv`, e.g. `store_1_product.csv` or `store_8_price.csv`.
 
 ## Which values are exported?
 
