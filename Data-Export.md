@@ -24,6 +24,10 @@ Example:
 
 There will be a lock file for every store named "ffexport_{storeid}.lock" created for every product-export and deleted after the export is finished. If the export crashes no more import is possible for the next two hours (this is the default value which can be changed). If the lock-file is older then two hours, the export starts and the lock-file will be refreshed.
 
+#### File location on server
+
+Physically export files are located under `/{magento/path}/var/factfinder` directory. 
+The names have the following template: `store_{store-id}_{export-type}.csv`, e.g. `store_1_products.csv` or `store_8_price.csv`.
 
 ## Which values are exported?
 
