@@ -1,0 +1,10 @@
+By default ASN uses native magento (or theme specific) templates for layered navigation.
+If you'd like to customize your filters, you can edit the corresponding templates.
+
+The instructions below should be done in the template `catalog/layer/filter.phtml`.
+
+In case you want to use **preview images**, enable them in the FF panel and then you can access their URL by calling `$_item->getPreviewImage()`. 
+
+The **number of filter elements** that should be shown in detail is described by the value `$this->getLinkCount()`. Normally all elements that exceed this value will be shown in a drop-down box. 
+
+The value in **unit** is also important for displaying groups. This should be shown after each element value. It can be access in the following way: `$this->getUnit()`.
