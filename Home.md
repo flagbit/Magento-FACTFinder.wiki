@@ -23,6 +23,7 @@ General information about the aim and purpose of the module can be found at the 
 * [[Integrate Campaigns]]
 * [[Use a different slider]]
 * [[ASN customization]]
+* [[Tag cloud]]
 
 #### [[FAQ|Frequent problems and questions]]
 
