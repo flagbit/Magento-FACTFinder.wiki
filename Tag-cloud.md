@@ -2,7 +2,7 @@ If you suddenly need a tag cloud you can use the one FACT-Finder provides.
 
 To do that just include the block to your layout:
 
-`<block type="factfinder_tagcloud/tagCloud" name="factfinder.tagcloud" template="catalogsearch/term.phtml"/>`
+    <block type="factfinder_tagcloud/tagCloud" name="factfinder.tagcloud" template="catalogsearch/term.phtml"/>
 
 By default it is shown on the no-result page.
 
