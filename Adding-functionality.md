@@ -1,5 +1,5 @@
-Whenever it is necessary to modify the extension it is also necessary to to reflect the extension structure into the local code directory at the first step, which makes it possible to extend and overwrite the extenion.
-Example: According to `app/code/community/Flagbit/FactFinder` create `app/code/local/YourName/FactFinder` where the necessary directories and files can be put.
+Whenever it is necessary to modify the extension you can use standard Magento rewrites in your own customization module.
+Example: According to `app/code/community/FACTFinder/{SubmoduleName}` create `app/code/local/YourName/{SubmoduleName}` where you rewrite necessary files.
 
 ## Create a Handler
 Adding functionality is often an important task to fit to the requirements of a shop. In the most cases this should be functionality that uses functions of FACT-Finder, practical building a specific request and doing something with these products, for example showing top-seller products on the start page.
