@@ -22,6 +22,7 @@ General information about the aim and purpose of the module can be found at the 
 * [[Customize Suggest]]
 * [[Integrate Campaigns]]
 * [[Use a different slider]]
+* [[ASN customization]]
 
 #### [[FAQ|Frequent problems and questions]]
 
