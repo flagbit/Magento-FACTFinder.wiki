@@ -34,30 +34,16 @@ Possible block types are:
 
 For *advisory campaigns* it is very similar, except of there are no parameters to set. This is the layout definition for the general advisory campaign:
 
-<pre><code><block
-  type="factfinder/campaign_advisory"
-  after="factfinder.campaign.feedback"
-  name="factfinder.campaign.advisory"
-  template="factfinder/campaign/advisory.phtml" /></code></pre>
+<pre><code><block type="factfinder_campaigns/advisory_search" name="ff.search.advisory" before="-" template="factfinder/campaigns/advisory.phtml" /></code></pre>
 
 It is also possible to display advisory campaigns on product detail pages:
 
-<pre><code><block
-  type="factfinder/campaign_product_advisory"
-  before="product.info"
-  name="factfinder.campaign.advisory"
-  template="factfinder/campaign/product/advisory.phtml" /></code></pre>
-
-..and at the cart overview page:
-
-<pre><code><block
-  type="factfinder/campaign_cart_advisory"
-  before="-"
-  name="factfinder.campaign.advisory"
-  template="factfinder/campaign/cart/advisory.phtml" /></code></pre>
-
-Just have a look at the [layout/factfinder.xml](https://github.com/Flagbit/Magento-FACTFinder/blob/master/src/app/design/frontend/base/default/layout/factfinder.xml) to see all examples and how they are referenced with the other blocks of Magento.
+<pre><code><block type="factfinder_campaigns/advisory_product" name="ff.search.advisory" before="-" template="factfinder/campaigns/advisory.phtml" /></code></pre>
 
 ---
 
-*Pushed products* are integrated with the same block type as feedback campaigns, but it is recommended to create an dedicated template for pushed products (there is none in the standard module). To fetch pushed products within the template, you can use @$this->getPushedProductsCollection()@. The number is not necessary in this case but could also be used. See the template @factfinder/campaign/feedback.phtml@ as an example.
+*Pushed products* are implemented for search, category, product and cart pages. The template is mainly the same as for upsell products.
+
+---
+
+Just have a look at the "layout/factfinder/campaigns.xml":https://github.com/Flagbit/Magento-FACTFinder/blob/next/src/app/design/frontend/base/default/layout/factfinder/campaigns.xml to see all examples and how they are referenced with the other blocks of Magento.
