@@ -8,3 +8,5 @@ In case you want to use **preview images**, enable them in the FF panel and then
 The **number of filter elements** that should be shown in detail is described by the value `$this->getLinkCount()`. Normally all elements that exceed this value will be shown in a drop-down box. 
 
 The value in **unit** is also important for displaying groups. This should be shown after each element value. It can be access in the following way: `$this->getUnit()`.
+
+The same changes will also affect the catalog navigation.
