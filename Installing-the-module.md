@@ -35,4 +35,4 @@ After such a manual installation you should refresh the configuration cache of M
 
 ## Upgrading from < 4.0
 There is not much to do to upgrade to >= 4.0. Ensure that you delete all module related files on your webserver first. Then copy over the current version and clean your magento cache. Go to "System -> Configuration -> FACT-Finder", enable your features and finally the module for your store view.
-If you have customized some of the templates, you'd need to adapt them. Use the _Customization_ section for that.
+If you have customized some of the templates, you'd need to adapt them. Use the _Customizing_ section for that.
