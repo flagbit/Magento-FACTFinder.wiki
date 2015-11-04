@@ -136,6 +136,7 @@ This option must also be enabled if secondary channels need to be considered for
 
 #### Product Identifier
 Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static.
+
 If this setting is changed, a change also needs to be considered at the FACT-Finder configuration, otherwise the search might not work anymore. Please consult your technical FACT-Finder contact before changing this.
 
 #### Campaigns Product Identifier
