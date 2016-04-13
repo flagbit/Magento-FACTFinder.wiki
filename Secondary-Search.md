@@ -16,5 +16,4 @@ Of course it's a bigger effort to get the wished search-result layout and design
 
 
 ## Add secondary suggestions
-Getting the suggestions from the secondary channels into the shop is easier. You just need to enable [the suggest proxy](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#use-proxy-for-suggest) and that's it.
-Customizing suggest is possible by overwriting and modifying the script [app/design/frontend/base/default/template/factfinder/form.advancedsuggest68.phtml](https://github.com/Flagbit/Magento-FACTFinder/blob/master/src/app/design/frontend/base/default/template/factfinder/form.advancedsuggest68.phtml). For a merged suggest result the variable `data[0].channel` is set for each item, which is not the case by default.
+Getting the suggestions from the secondary channels into the shop is easier. You just need to enable [the suggest proxy](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#use-proxy-for-suggest).
