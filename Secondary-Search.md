@@ -10,7 +10,7 @@ This are key-features of the "secondary search" feature:
 ## Customize the result templates
 The template for the secondary search result is very basic and should be customized before using it. The default template can be found at [app/design/frontend/base/default/template/factfinder/suggest/advancedsuggest.phtml](https://github.com/Flagbit/Magento-FACTFinder/blob/master/src/app/design/frontend/base/default/template/factfinder/suggest/advancedsuggest.phtml) with a rudimentary usage of the given object.
 
-Having a look on the [used block class "Secondaryresult.php"](https://github.com/Flagbit/Magento-FACTFinder/blob/master/src/app/code/community/Flagbit/FactFinder/Block/Secondaryresult.php) shows you that it's possible to get the complete search-result-adapter from the underlying library which can be used to show the ASN, sorting etc. Normally it will just necessary to show the top results and that's it.
+Having a look on the [used block class "Suggest.php"](https://github.com/Flagbit/Magento-FACTFinder/blob/master/src/app/code/community/FactFinder/Suggest/Model/Handler/Suggest.php) shows you that it's possible to get the complete search-result-adapter from the underlying library which can be used to show the ASN, sorting etc. Normally it will just necessary to show the top results and that's it.
 
 Of course it's a bigger effort to get the wished search-result layout and design, but actually there is no standard way.
 
