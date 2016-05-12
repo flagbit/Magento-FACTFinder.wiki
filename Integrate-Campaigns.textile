@@ -36,9 +36,6 @@ For *advisory campaigns* it is very similar, except of there are no parameters t
 
 <pre><code><block type="factfinder_campaigns/advisory_search" name="ff.search.advisory" before="-" template="factfinder/campaigns/advisory.phtml" /></code></pre>
 
-It is also possible to display advisory campaigns on product detail pages:
-
-<pre><code><block type="factfinder_campaigns/advisory_product" name="ff.search.advisory" before="-" template="factfinder/campaigns/advisory.phtml" /></code></pre>
 
 ---
 
