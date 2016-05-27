@@ -138,7 +138,7 @@ This option must also be enabled if secondary channels need to be considered for
 Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static. Please ensure that you have configured the identifier which has the field role "Data record ID" on FACT-Finder side.
 
 #### Campaigns Product Identifier
-Since FACT-Finder 6.11 it is possible to set different identifiers product related campaigns. Please ensure that you have configured the identifier which has the field role "Product number for display" on FACT-Finder side.
+Since FACT-Finder 6.11 it is possible to set different identifiers for product related campaigns. Please ensure that you have configured the identifier which has the field role "Product number for display" on FACT-Finder side.
 
 #### Enable campaigns on product page
 With that flag you can decide whether campaigns should be shown on product detail page or not.
