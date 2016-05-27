@@ -6,7 +6,7 @@ A new item has been added within the configuration area to the catalogue section
 
 Each of the options shown will be treated separately in the following section. After all options have been properly set, save the configuration by clicking on “Save Config” in the upper right corner of the form.
 
-_\*1: During installation, the extension adds new access rights to the system. If the configuration utility or the FACT-Finder area within the utility are not displayed, you may need to log out and log back into the admin interface, because the system reloads the configuration data during the login process._
+_\*1: During installation, the extension adds new access rights to the system. If the configuration utility or the FACT-Finder area within the utility is not displayed, you may need to log out and log back into the admin interface, because the system reloads the configuration data during the login process._
 
 _\*2: Depending on the settings, the option group “General Settings” may be closed. Open the option group by clicking on the green bar._
 
@@ -22,11 +22,11 @@ At this point, the installation has already been completed; you may now take adv
 #### Enabled
 Shows whether the FACT-Finder extension is currently active or not. With multi-store systems, it may be activated for certain areas and deactivated in others. When enabling the extension, a basic test will be performed, such as checks regarding incompatibilities with other extensions.
 
-Attention: Problems with enabling the extensions may not only arise because of an false configuration but also if the configured FACT-Finder is not set up properly. Please get in touch with your technical contact at Omikron to let him check the settings of the according FACT-Finder.
+Attention: Problems with enabling the extensions may not only arise because of a false configuration but also if the configured FACT-Finder is not set up properly. Please get in touch with your technical contact at Omikron to let him check the settings of the according FACT-Finder.
 The most common problem is a missing data feed at FACT-Finder, however it is possible to do an export with the extension even if that "Enabled" flag is not activated.
 
 #### Server URL <sup>*3</sup>
-URL of the FACT-Finder server, for example "magento.fact-finder.de".
+URL of the FACT-Finder server, for example "cname.fact-finder.com".
 
 #### Server Port <sup>*3</sup>
 Server port of the FACT-Finder server, such as "80" (which is the default for the most FACT-Finder instances)
@@ -35,7 +35,7 @@ Server port of the FACT-Finder server, such as "80" (which is the default for th
 Protocol of the Tomcat server (http is the default for the most Tomcat instances)
 
 #### Context Name <sup>*3</sup>
-Search context for the current shop. Each store view normally has its own search context.
+Context name of the FACT-Finder application on the server, for example "FACT-Finder".
 
 #### User Name
 User name for communicating with the FACT-Finder server. 
@@ -44,10 +44,10 @@ User name for communicating with the FACT-Finder server.
 Password for communicating with the FACT-Finder server. It can be changed at the FACT-Finder Management interface.
 
 #### Primary Channel
-Multiple search indexes may be stored within one FACT-Finder server. Each channel offers access to one of those indexes.
+Multiple search indexes may be stored within one FACT-Finder server. Each channel offers access to one of those indexes. Each store view normally has its own search channel.
 
 #### Secondary Channel
-It is possible to search in several channels at once (more information about that at [[Secondary Search]]). To add more then one channel here, you can just separate them by semicolon.
+It is possible to search in several channels at once (more information about that at [[Secondary Search]]). To add more than one channel here, you can just separate them by semicolon.
 Please consider, that using the secondary also in suggest needs the suggest-proxy to be activated (see below).
 
 #### Language
@@ -100,16 +100,16 @@ WARNING: For the transmission of products sold to FACT-Finder, the Magento-CronJ
 #### Attributes
 At the Store View level (also on global) it is possible to add certain attributes to the export. This can be used to export attributes that are not configured for search, facets or sorting.
 
-Please be careful with deleting them again as the FACT-Finder might not work any more. To handle that it is necessary to reconfigure the FACT-Finder field settings. 128 fields are the limit on FACT-Finder side.
+Please be careful with deleting them again as the FACT-Finder might not work anymore. To handle that it is necessary to reconfigure the FACT-Finder field settings. 128 fields are the limit on FACT-Finder side.
 
 #### Remove html entities and tags
-Like the title said it already. With that option you can strip html entities and tags from attribute labels and values.
+Like the title said it already. With that option you can decode html entities and strip html tags from attribute labels and values.
 
 #### _Export_
 At the end of the Export Configuration section you'll find a couple of links.
 
 ##### - Trigger Realtime Export (deprecated)
-Clicking it will cause the browser to display the export inside the browser tab which is not wished normally. Also the export is generated in realtime which can take a long time depending on the amount of products. 
+Clicking it will cause the browser to display the export inside the browser tab which is not wished normally. Also the export is generated in real-time which can take a long time depending on the amount of products. 
 
 To get the URL please right-click the link and copy the URL.
 
@@ -119,7 +119,7 @@ A click on that link will offer you a download of the last export for the select
 **This link is only visible if there was already an export of the current selected store.**
 
 ##### - Export Link for FACT-Finder Wizard
-This is the link which should be configured in FACT-Finder as import url. To get the URL please right-click the link and copy the URL.
+This is the link which should be configured in FACT-Finder as import URL. To get the URL please right-click the link and copy the URL.
 
 **This link is only visible if there was already an export of the current selected store.**
 
@@ -128,28 +128,26 @@ This is the link which should be configured in FACT-Finder as import url. To get
 ![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-details.png)
 
 #### Enable Personalization (>= 7.0)
-Since FACT-Finder 7.0 it is possible to get personalized search results. To get those, you have to set this flag to "yes". It will send session based data to FACT-Finder on customer login and every search request. All data is hashed and not sent as a clear text.
+Since FACT-Finder 7.0 it is possible to get personalized search results. To get those, you have to set this flag to "yes". It will send session based data to FACT-Finder on customer login and every search request. All data is hashed and not sent as a clear text. It is necessary to have the Tracking functionality enabled.
 
 #### Use Proxy for Suggest
 By default (if this option is not enabled) the browser of the user will connect directly to the FACT-Finder service to fetch the suggest results. However if this makes problems (e.g. the FACT-Finder service is only reachable from the shop-server) the proxy can be enabled. In this case the Suggest requests will be sent to the shop server which redirects them to FACT-Finder.
 This option must also be enabled if secondary channels need to be considered for Suggest results, as the proxy merges the two suggest results.
 
 #### Product Identifier
-Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static.
-
-If this setting is changed, a change also needs to be considered at the FACT-Finder configuration, otherwise the search might not work anymore. Please consult your technical FACT-Finder contact before changing this.
+Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static. Please ensure that you have configured the identifier which has the field role "Data record ID" on FACT-Finder side.
 
 #### Campaigns Product Identifier
-Since FACT-Finder 6.10 it is possible to set different identifiers for search, campaigns and tracking. Please ensure that you have the same mapping in the FACT-Finder import.
+Since FACT-Finder 6.11 it is possible to set different identifiers product related campaigns. Please ensure that you have configured the identifier which has the field role "Product number for display" on FACT-Finder side.
 
 #### Enable campaigns on product page
 With that flag you can decide whether campaigns should be shown on product detail page or not.
 
 #### Tracking Product Identifier
-Since FACT-Finder 6.10 it is possible to set different identifiers for search, campaigns and tracking. Please ensure that you have the same mapping in the FACT-Finder import.
+Since FACT-Finder 6.11 it is possible to set different identifiers for tracking. Please ensure that you have configured the identifier which has the field role "Product number for tracking" on FACT-Finder side.
 
 #### Redirect to product details page for single results
-If enabled there won't be a search result with one product any more. Instead the extension will redirect to the details page. **This only works if the ArticleNumberSearch is enabled in FACT-Finder.**
+If enabled there won't be a search result with one product any more. Instead the extension will redirect to the details page. **This only works if the ArticleNumberSearch based on regular expression is enabled in FACT-Finder.**
 
 #### Internal IPs
 It's possible to define internal IP addresses. Search requests from these IPs will be logged as "internal" requests, which causes the optimization to ignore such requests and the logfile analysis can also differ between these types.
@@ -173,13 +171,13 @@ If enabled FACT-Finder will be used for the catalog listing. It is necessary to 
 Specifies whether JavaScript should be sent to FACT-Finder directly, or via the web server, to get keyword suggestions.
 
 #### Recommendation
-Uses the FACT-Finder recommendation engine to replace the upselling and crossselling feature of Magento.
+Uses the FACT-Finder recommendation engine to replace the upselling and cross selling feature of Magento.
 
 #### Tag Cloud
 Replaces the generated "search-terms" of Magento with the data from the FACT-Finder tagcloud.
 
 #### Tracking
-Uses the FACT-Finder tracking engine to generate better search & recommendation results.
+Uses the FACT-Finder tracking engine to generate better search & recommendation results. 
 
 #### Campaigns
-Enables campaigns for searchresult-, product- and cart-campaigns.
+Enables campaigns for result listing, product detail and shopping cart pages.
