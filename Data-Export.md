@@ -67,6 +67,6 @@ The URL to these two other exports is similar to the product export, just with t
 ##FTP Upload
 Version >4.1.8
 
-The module supports also uploading export files to a remote FTP directory, which can be [configured in the backend](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#ftp-configuration).
+The module supports also uploading export files to a remote FTP directory, which can be [configured in the backend](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#ftp-upload-configuration).
 
 The export files get added to a store specific ZIP archive which then gets uploaded to FTP. Please note, FTP upload is triggered only after a successful `product` export. If you want your `stock` and `price` files also to be uploaded in the same archive, make sure they were create before the product export.
