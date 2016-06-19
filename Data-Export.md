@@ -63,3 +63,10 @@ If exporting prices and stock and the indexing process are fast enough, an hourl
 The URL to these two other exports is similar to the product export, just with that one different keyword in the URL:
 * `{shop-domain}/factfinder/export/`**price**`?key={password-md5-hash}[&store={storeid}]`
 * `{shop-domain}/factfinder/export/`**stock**`?key={password-md5-hash}[&store={storeid}]`
+
+##FTP Upload
+Version >4.1.8
+
+The module supports also uploading export files to a remote FTP directory, which can be [configured in the backend](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#ftp-configuration).
+
+The export files get added to a store specific ZIP archive which then gets uploaded to FTP. Please note, FTP upload is triggered only after a successful `product` export. If you want your `stock` and `price` files also to be uploaded in the same archive, make sure they were create before the product export.
