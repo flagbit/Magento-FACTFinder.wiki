@@ -104,6 +104,16 @@ Please be careful with deleting them again as the FACT-Finder might not work any
 
 #### Remove html entities and tags
 Like the title said it already. With that option you can decode html entities and strip html tags from attribute labels and values.
+#### FTP upload configuration
+Here you can configure upload of export files to a remote FTP directory.
+Available settings:
+* Upload files to FTP host - enable the feature and open the rest of settings
+* FTP Host - host where the remote directory is located
+* FTP Port - leave empty for default (21)
+* FTP User - username to log in on the FTP server, use `anonymous` for anonymous uploads
+* FTP Password - password used for authentication
+* FTP Path - path on FTP server where the file should be uploaded to
+* Use SSL - defines, which protocol should be used for FTP connection: FTPS or FTP
 
 #### _Export_
 At the end of the Export Configuration section you'll find a couple of links.
