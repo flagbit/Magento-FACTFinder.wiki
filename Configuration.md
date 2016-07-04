@@ -38,7 +38,9 @@ Protocol of the Tomcat server (http is the default for the most Tomcat instances
 Context name of the FACT-Finder application on the server, for example "MyShopName".
 
 #### User Name
-User name for communicating with the FACT-Finder server. 
+User name for communicating with the FACT-Finder server. Please note, that for the configurable import trigger feature, the configured user account needs the following roles besides the obligatory role <em>SearchInterfaceUser</em>:
+- ImportManager
+- RecommendationEngineManager (If Recommendation-Engine import trigger is enabled)
 
 #### Password
 Password for communicating with the FACT-Finder server. It can be changed at the FACT-Finder Management interface.
