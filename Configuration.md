@@ -17,7 +17,7 @@ At this point, the installation has already been completed; you may now take adv
 
 ### Access Data
 
-![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-access.png)
+![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-access.png)
 
 #### Enabled
 Shows whether the FACT-Finder extension is currently active or not. With multi-store systems, it may be activated for certain areas and deactivated in others. When enabling the extension, a basic test will be performed, such as checks regarding incompatibilities with other extensions.
@@ -26,7 +26,7 @@ Attention: Problems with enabling the extensions may not only arise because of a
 The most common problem is a missing data feed at FACT-Finder, however it is possible to do an export with the extension even if that "Enabled" flag is not activated.
 
 #### Server URL <sup>*3</sup>
-URL of the FACT-Finder server, for example "cname.fact-finder.com".
+URL of the FACT-Finder server, for example "myshopname.fact-finder.com".
 
 #### Server Port <sup>*3</sup>
 Server port of the FACT-Finder server, such as "80" (which is the default for the most FACT-Finder instances)
@@ -35,7 +35,7 @@ Server port of the FACT-Finder server, such as "80" (which is the default for th
 Protocol of the Tomcat server (http is the default for the most Tomcat instances)
 
 #### Context Name <sup>*3</sup>
-Context name of the FACT-Finder application on the server, for example "FACT-Finder".
+Context name of the FACT-Finder application on the server, for example "MyShopName".
 
 #### User Name
 User name for communicating with the FACT-Finder server. 
@@ -62,12 +62,12 @@ Security key for transmissions between the web server and the FACT-Finder server
 #### Advanced Authentication Postfix
 Second security key for transmissions similar to the prefix.
 
-_\*3: If you get only a URL as access data, the most data can be extracted from there. For example you get `http://example.fact-finder.com:8081/yourshopname/Management.ff` then the **Server-URL** is "example.fact-finder.com", **Server-Port** is "8081" (if none is specified it's "80") and the **Context name** is "yourshopname"_
+_\*3: If you get only a URL as access data, the most data can be extracted from there. For example you get `http://myshopname.fact-finder.com:8080/MyShopName-UI` then the **Server-URL** is "myshopname.fact-finder.com", **Server-Port** is "8080" (if none is specified it's "80") and the **Context name** is "MyShopName"_
 
 
 ### Fallback Configuration
 
-![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-fallback.png)
+![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-fallback.png)
 
 #### Use Fallback
 If this option is activated, the Magento built-in search will be used as soon as FACT-Finder is not reachable. It is request based which means that on every search request magento checks the connectivity to FACT-Finder and if it is not reachable it shows magento's built-in search. There's no time limit like in previous versions of this module.
@@ -76,10 +76,13 @@ This option should only be activated if the built-in search works.
 
 ### Export Configuration
 
-![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-export.png)
+![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-export.png)
 
 #### Export Images and Deeplinks
 Determines whether images or deeplinks should be determined during the export and whether they should be transferred to FACT-Finder. This allows the automatic completion to display images and direct links to the results of the current search during the entry. However, this option may lead to a higher use of the server’s capacity during the export.
+
+#### Export products without categories
+Determines whether products without category assignments should be exported.
 
 #### Size of Suggest Images
 Enter the desired edge length of the Suggest images in pixels. During the export a version of the images in that size will be created inside Magento. If you do not want them to be resized enter "0".
@@ -104,16 +107,6 @@ Please be careful with deleting them again as the FACT-Finder might not work any
 
 #### Remove html entities and tags
 Like the title said it already. With that option you can decode html entities and strip html tags from attribute labels and values.
-#### FTP upload configuration
-Here you can configure upload of export files to a remote FTP directory.
-Available settings:
-* Upload files to FTP host - enable the feature and open the rest of settings
-* FTP Host - host where the remote directory is located
-* FTP Port - leave empty for default (21)
-* FTP User - username to log in on the FTP server, use `anonymous` for anonymous uploads
-* FTP Password - password used for authentication
-* FTP Path - path on FTP server where the file should be uploaded to
-* Use SSL - defines, which protocol should be used for FTP connection: FTPS or FTP
 
 #### _Export_
 At the end of the Export Configuration section you'll find a couple of links.
@@ -133,12 +126,37 @@ This is the link which should be configured in FACT-Finder as import URL. To get
 
 **This link is only visible if there was already an export of the current selected store.**
 
+#### Trigger Data import
+Determines whether the data import - with download flag if FTP upload is disabled - is triggered after the product data feed has been updated via Magento or System cronjob.
+
+#### Import Delay Enabled
+If enabled, imports will be triggered with a delay between each other. Recommended for usage with FACT-Finder >= 7.1.
+
+#### Trigger Suggest import
+Determines whether the Suggest import is triggered after the data import.
+
+#### Trigger Recommendation import
+Determines whether the Recommendation-Engine import is triggered after the data import.
+
+#### Upload files to FTP host
+If enabled, the product, stock and price feeds are bundled per store in a ZIP file and uploaded to the configured host.
+#### FTP upload configuration
+Here you can configure upload of export files to a remote FTP directory.
+Available settings:
+* Upload files to FTP host - enable the feature and open the rest of settings
+* FTP Host - host where the remote directory is located
+* FTP Port - leave empty for default (21)
+* FTP User - username to log in on the FTP server, use `anonymous` for anonymous uploads
+* FTP Password - password used for authentication
+* FTP Path - path on FTP server where the file should be uploaded to
+* Use SSL - defines, which protocol should be used for FTP connection: FTPS or FTP
+
 ### General Config Data
 
-![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-details.png)
+![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-details.png)
 
-#### Enable Personalization (>= 7.0)
-Since FACT-Finder 7.0 it is possible to get personalized search results. To get those, you have to set this flag to "yes". It will send session based data to FACT-Finder on customer login and every search request. All data is hashed and not sent as a clear text. It is necessary to have the Tracking functionality enabled.
+#### Enable Personalization (>= 6.11)
+Since FACT-Finder 6.11 it is possible to get personalized search results. To get those, you have to set this flag to "yes". It will send session based data to FACT-Finder on customer login and every search request. All data is hashed and not sent as a clear text. It is necessary to have the Tracking functionality enabled.
 
 #### Use Proxy for Suggest
 By default (if this option is not enabled) the browser of the user will connect directly to the FACT-Finder service to fetch the suggest results. However if this makes problems (e.g. the FACT-Finder service is only reachable from the shop-server) the proxy can be enabled. In this case the Suggest requests will be sent to the shop server which redirects them to FACT-Finder.
@@ -159,6 +177,12 @@ Since FACT-Finder 6.11 it is possible to set different identifiers for tracking.
 #### Redirect to product details page for single results
 If enabled there won't be a search result with one product any more. Instead the extension will redirect to the details page. **This only works if the ArticleNumberSearch based on regular expression is enabled in FACT-Finder.**
 
+#### Use sorting options
+If enabled, it requires FACT-Finder >= 7.1 and the configuration of the desired sorting options in the FACT-Finder Backend. Differing sorting options for search result and category pages will not be available anymore when using this option.
+
+#### Use results per page options
+If enabled, it requires the configuration of the default and alternative results per page options in the FACT-Finder Backend. The option "All" will not be available anymore when using this option.
+
 #### Internal IPs
 It's possible to define internal IP addresses. Search requests from these IPs will be logged as "internal" requests, which causes the optimization to ignore such requests and the logfile analysis can also differ between these types.
 
@@ -169,7 +193,7 @@ If enabled the logfile `var/log/factfinder.log` will be written from the extensi
 ### Module Selection
 At this section it's possible to activate and deactivate the single modules of FACT-Finder respectively use FACT-Finder to replace certain functionalities in the shop. Only the licensed modules should be activated - the others should not work anyway. Enabling unlicensed options that might work anyway may cause additional costs.
 
-![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/next/documentation/images/config-modules.png)
+![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-modules.png)
 
 #### After Search Navigation
 Enables the ASN / facet functionality in the search.
