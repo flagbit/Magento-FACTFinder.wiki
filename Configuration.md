@@ -204,16 +204,16 @@ Enables the ASN / facet functionality in the search.
 If enabled FACT-Finder will be used for the catalog listing. It is necessary to have the ASN functionality enabled, otherwise there won't be any facets on the category pages.
 
 #### Suggest
-Specifies whether JavaScript should be sent to FACT-Finder directly, or via the web server, to get keyword suggestions.
+Specifies whether AJAX requests should be sent to FACT-Finder directly, or via the web server, to get keyword suggestions.
 
 #### Recommendation
-Uses the FACT-Finder recommendation engine to replace the upselling and cross selling feature of Magento.
+Uses the FACT-Finder recommendation engine to replace the upselling and cross selling feature of Magento on product detail and shopping cart pages.
 
 #### Tag Cloud
 Replaces the generated "search-terms" of Magento with the data from the FACT-Finder tagcloud.
 
 #### Tracking
-Uses the FACT-Finder tracking engine to generate better search & recommendation results. 
+Enables the FACT-Finder tracking in order to generate better search results. It is the foundation for the recommendations and the personalized results. 
 
 #### Campaigns
 Enables campaigns for result listing, product detail and shopping cart pages.
