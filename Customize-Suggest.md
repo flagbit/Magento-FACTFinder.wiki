@@ -1,8 +1,28 @@
 As of version 4.0, all modification can be done from within the template files. We recommend that you create your own template as a copy of the existing template file `advancedsuggest.phtml` (to be found in `app\design\frontend\base\default\template\factfinder\suggest`) and then use the new template in `app\design\frontend\{you_package}\{your_theme}\layout\factfinder\suggest.xml`).
 
-##### Customizing suggest structure (JS)
+##### Customizing the JS file
 The template file uses a JavaScript object FactfinderSuggest, which contains a method called `loadDataCallback`, that can be extended. The definition of the object can be found in the original which file is located under `/js/factfinder/suggest.js` and defined in the `suggest.xml` file.
 
+So, if you want to change something in the JS file, follow the instructions:
+
+-  Copy `suggest.xml` to your theme
+-  Change 
+
+```xml
+<action method="addJs"><script>factfinder/suggest.js</script></action>
+``` 
+
+  to something like 
+
+```xml
+<action method="addItem"><type>skin_js</type><script>js/factfinder/suggest.js</script></action>
+```
+
+ -  Copy `js/factfinder/suggest.js` to `skin/frontend/your_package/your_theme/js/factfinder/suggest.js`
+ -  Make any changes you want.
+
+
+#### What can potentially be changed
 This and potentially the CSS are the only places you need to make changes to. The function is responsible for constructing the whole Suggest result from the JSON response delivered by the module. The downside is that you have to generate the Suggest result in code instead of just defining a few HTML templates. The upside, however, is that you can create pretty much anything within this function. The original `advancedsuggest.phtml` showcases the following capabilities:
 
 * Using results from all FACT-Finder channels (primary and all secondary channels)
