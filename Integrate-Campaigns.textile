@@ -19,11 +19,13 @@ Currently implemented labels for cart and product pages:
 
 You can also integrate *feedback campaigns* in any other place of your layout by simply adding the following block definition into the layout.
 
-<pre><code><block type="factfinder_campaign/feedback_search" name="some.feedback.name" template="factfinder/campaign/feedback.phtml">
+```xml
+<block type="factfinder_campaign/feedback_search" name="some.feedback.name" template="factfinder/campaign/feedback.phtml">
     <action method="setLabel"><!-- optional -->
         <label>some specific place</label>
     </action>
-</block></code></pre>
+</block></code>
+```
 
 Possible block types are:
  - factfinder_campaign/feedback_search ->(search and category pages)
@@ -34,7 +36,9 @@ Possible block types are:
 
 For *advisory campaigns* it is very similar, except of there are no parameters to set. This is the layout definition for the general advisory campaign:
 
-<pre><code><block type="factfinder_campaigns/advisory_search" name="ff.search.advisory" before="-" template="factfinder/campaigns/advisory.phtml" /></code></pre>
+```xml
+<block type="factfinder_campaigns/advisory_search" name="ff.search.advisory" before="-" template="factfinder/campaigns/advisory.phtml" />
+```
 
 
 ---
