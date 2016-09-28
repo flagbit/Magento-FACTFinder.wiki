@@ -11,8 +11,12 @@ The recommendation module uses the same logic for both types of collections and 
 
 For displaying up-sell product the following block should be defined in the theme XML for product page:
 
-    <block type="catalog/product_list_upsell" name="product.info.upsell" as="upsell_products" template="catalog/product/list/upsell.phtml" />
+```xml
+<block type="catalog/product_list_upsell" name="product.info.upsell" as="upsell_products" template="catalog/product/list/upsell.phtml" />
+```
 
 For displaying cross-sell product the following block should be defined in the theme XML for cart page:
 
-    <block type="checkout/cart_crosssell" name="checkout.cart.crosssell" as="crosssell" template="checkout/cart/crosssell.phtml"/>
+```xml
+<block type="checkout/cart_crosssell" name="checkout.cart.crosssell" as="crosssell" template="checkout/cart/crosssell.phtml"/>
+```
