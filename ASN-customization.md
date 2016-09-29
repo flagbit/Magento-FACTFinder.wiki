@@ -9,6 +9,6 @@ The **number of filter elements** (formely: detailed links) that should be shown
 
 The value in **unit** is also important for displaying groups. This should be shown after each element value. It can be access in the following way: `$this->getUnit()`.
 
-The **clusterLevel** can be used in case of the category tree group for the indentation of the filter elements depending on their category path level. The value provided by `$this->getClusterLevel()` is between the range 0 and 9.
+The **clusterLevel** can be used in case of the category tree group for the indentation of the filter elements depending on their category path level. The value provided by `$_item->getClusterLevel()` is between the range 0 and 9.
 
 The same changes will also affect the catalog navigation.
