@@ -20,3 +20,5 @@ For displaying cross-sell product the following block should be defined in the t
 ```xml
 <block type="checkout/cart_crosssell" name="checkout.cart.crosssell" as="crosssell" template="checkout/cart/crosssell.phtml"/>
 ```
+
+The same can be done for any other page on the website, sometimes the block should be called from the template, but this a topic not specific to the module.
