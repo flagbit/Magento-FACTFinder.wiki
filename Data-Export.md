@@ -39,6 +39,7 @@ These five fields are exported all the time:
 - `filterable_attributes`: A collection with all attributes that are defined as "filterable". The attributes are formatted in a certain key-value format as FACT-Finder expects it. It must be configured on FACT-Finder side using the field type "multi-attribute".
 - `searchable_attributes`: A collection with all attribute values that are defined as "searchable". The values are simply separated by comma.
 - `numerical_attributes`: A collection with all attributes that are defined as "filterable" and has the input type "price". It must be configured on FACT-Finder side using the field type "multi-attribute".
+- `deeplink`: The deeplink will be used for the product suggestions and refers to the configurable/parent product.
 
 Additionally all system attributes are exported as a separate csv field. Normally this are attributes like "name", "price", "description" etc.
 Also all attributes are added as a separate field, which are defined as "sortable".
