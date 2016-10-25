@@ -173,6 +173,12 @@ Since FACT-Finder 6.11 it is possible to set different identifiers for product r
 #### Enable campaigns on product page
 With that flag you can decide whether campaigns should be shown on product detail page or not.
 
+#### Enable campaigns on landing page
+With that flag you can decide whether product campaigns should be shown on category pages which don't display only products. The product campaign you configure in FACT-Finder >= 7.2, will have to use the category id as a page id condition.
+
+#### Enable campaigns on start page
+With that flag you can decide whether product campaigns should be shown on the start page of the shop. The product campaign you configure in FACT-Finder >= 7.2, will have to use `start` as the page id condition.
+
 #### Tracking Product Identifier
 Since FACT-Finder 6.11 it is possible to set different identifiers for tracking. Please ensure that you have configured the identifier which has the field role "Product number for tracking" on FACT-Finder side.
 
@@ -216,4 +222,4 @@ Replaces the generated "search-terms" of Magento with the data from the FACT-Fin
 Enables the FACT-Finder tracking in order to generate better search results. It is the foundation for the recommendations and the personalized results. 
 
 #### Campaigns
-Enables campaigns for result listing, product detail and shopping cart pages.
+Enables campaigns for result listing, product detail, shopping cart, category start and the shop start pages.
