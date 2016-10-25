@@ -5,7 +5,7 @@ This applies to the following types:
 
 *Feedback campaigns* are label-based. This means that by adding a specific label to the campaigns in the FF interface you can make these feedbacks appear in different places of the page.
 
-Currently implemented labels for search, category, cart and product pages:
+Currently implemented labels for search, category, shop start, cart and product pages:
  - above pushed product
  - below pushed product
 
@@ -29,7 +29,7 @@ Possible block types are:
  - factfinder_campaign/feedback_search ->(search and category pages)
  - factfinder_campaign/feedback_cart  -> (cart and checkout pages)
  - factfinder_campaign/feedback_product ->(product page)
- - factfinder_campaign/feedback_page ->(category entry pages)
+ - factfinder_campaign/feedback_page ->(category start and the shop start pages)
 
 ---
 
