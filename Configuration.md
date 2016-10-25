@@ -80,8 +80,8 @@ This option should only be activated if the built-in search works.
 
 ![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-export.png)
 
-#### Export Images and Deeplinks
-Determines whether images or deeplinks should be determined during the export and whether they should be transferred to FACT-Finder. This allows the automatic completion to display images and direct links to the results of the current search during the entry. However, this option may lead to a higher use of the server’s capacity during the export.
+#### Export Images
+Determines whether images should be determined during the export and whether they should be transferred to FACT-Finder. This allows the automatic completion to display images to the results of the current search during the entry. However, this option may lead to a higher use of the server’s capacity during the export.
 
 #### Export products without categories
 Determines whether products without category assignments should be exported.
