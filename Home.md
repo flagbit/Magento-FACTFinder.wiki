@@ -32,8 +32,9 @@ General information about the aim and purpose of the module can be found at the 
 
 
 ### For Contributors
+
 #### General
-* [[Development process]]
+* [[Guide for Contributors]]
 * [[Architecture Overview]]
 
 #### Implementation Details
