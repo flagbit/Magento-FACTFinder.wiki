@@ -24,7 +24,7 @@
 
 ### For Contributors
 #### General
-* [[Development process]]
+* [[Guide for Contributors]]
 * [[Architecture Overview]]
 
 #### Implementation Details
