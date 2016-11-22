@@ -16,9 +16,13 @@ Since version 4.0 we recommend to set up the product export as a cronjob. There 
 This method is only suggested for a product catalog with <= 10000 products. The module comes with a standard magento cronjob which can be enabled in the backend under "System -> Configuration -> FACT-Finder -> FACT-Finder Cron Export Settings"
 
 #### System Cronjob
-Our recommendation is always (if your server provider allows it) to setup the product export through a system cronjob. With that method you can export large amounts of products without influencing magento's performance and delaying other cronjobs. For that we provide a cli script in magento's shell folder.
+Our recommendation is always (if your server provider allows it) to setup the product export through a system cronjob. With that method you can export large amounts of products without influencing magento performance and delaying other cronjobs. For that we provide a cli script in magento's shell folder.
 
-Example:
+Too see, which options are available in the current version of the module, execute the script without parameters - the usage help message will be shown:
+
+`php factfinder.php`
+
+Then you can choose the exact parameters that you need and setup your cronjob. Example:
 
 `50 1 * * * /usr/bin/php -d memory_limit=2G /var/www/shell/factfinder.php --exportAllTypesForAllStores > /dev/null` 
 
@@ -65,6 +69,6 @@ The URL to these two other exports is similar to the product export, just with t
 ##FTP Upload
 Version >4.1.8
 
-The module supports also uploading export files to a remote FTP directory, which can be [configured in the backend](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#ftp-upload-configuration).
+The module supports also uploading export files to a remote FTP directory, which can be [configured in the backend](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#ftp-upload-configuration). If it was enabled FTP upload is triggered  independently of which way the export was executed.
 
-The export files get added to a store specific ZIP archive which then gets uploaded to FTP. Please note, FTP upload is triggered only after a successful `product` export. If you want your `stock` and `price` files also to be uploaded in the same archive, make sure they were create before the product export.
+The export files get added to a store specific ZIP archive which then gets uploaded to FTP. Please note, FTP upload is triggered only after a successful `product` export. If you want your `stock` and `price` files also to be uploaded in the same archive, make sure they were created before the product export.
