@@ -89,16 +89,52 @@ This option should only be activated if the built-in search works.
 ![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-export.png)
 
 #### Export Images
-Determines whether images should be determined during the export and whether they should be transferred to FACT-Finder. This allows the automatic completion to display images to the results of the current search during the entry. However, this option may lead to a higher use of the server’s capacity during the export.
+Determines whether images should be included to the export and whether they should be transferred to FACT-Finder. This allows to show thumbnails on suggest results. However, it may lead to a higher server load during the export (time or/and memory usage).
+
+#### Size of Suggest Images
+The desired dimensions of the Suggest images in pixels. If you do not want them to be resized enter "0". Different width and length may be specified in the following format _40x50_.
+
+#### Type of Suggest images
+There are several types of images inside Magento that can be defined differently for each product. With this option it's possible to specify which type should be used for Suggest.
+
+#### Remove html entities and tags
+With this option you can strip html tags from attribute labels and values.
 
 #### Export products without categories
 Determines whether products without category assignments should be exported.
 
-#### Size of Suggest Images
-Enter the desired edge length of the Suggest images in pixels. During the export a version of the images in that size will be created inside Magento. If you do not want them to be resized enter "0".
+#### Export out of stock products
+Determines whether products that are out of stock should be exported.
 
-#### Type of Suggest images
-There are several types of images inside Magento that can be defined differently for each product. With this option it's possible to specify which type should be used for Suggest.
+#### Attributes
+It is possible to add certain attributes to the export. This can be used to export attributes that are not configured for search, filter or sorting.
+It is also possible to explicitly specify attribute type and unit. These will be only considered if the setting _Use explicit attribute types_ was set to "Yes". Otherwise the specified attributes will be simply exported in separate fields.
+
+Be careful with removing the attributes as the FACT-Finder might not work anymore until the fields get reconfigured through FACT-Finder installer (in the FACT-Finder backend). 
+128 fields are the limit on FACT-Finder side.
+
+#### Trigger Data Import
+Defines whether data import should be started on FACT-Finder side after each successful export
+
+#### Trigger Suggest Import
+Defines whether suggest import should be started on FACT-Finder side after each successful export
+
+#### Trigger Recommendation Import
+Defines whether recommendation import should be started on FACT-Finder side after each successful export
+
+#### Import Delay Enabled
+Defines if each from the above triggers should be executed at the same time or with a delay. It is recommended for FACT-Finder 7.1+ to have this enabled.
+
+#### Upload files to FTP host
+Allows you to upload export files in a ZIP file to the specified FTP host. If set to "Yes", FTP configuration fields will appear.
+Available settings:
+* Upload files to FTP host - enable the feature and open the rest of settings
+* FTP Host - host where the remote directory is located
+* FTP Port - leave empty for default (21)
+* FTP User - username to log in on the FTP server, use `anonymous` for anonymous uploads
+* FTP Password - password used for authentication
+* FTP Path - path on FTP server where the file should be uploaded to
+* Use SSL - defines, which protocol should be used for FTP connection: FTPS or FTP
 
 #### Track product clicks
 If enabled click tracking is done on the search result pages.
@@ -108,18 +144,17 @@ Determines whether information should be collected and transferred to FACT-Finde
 
 #### Track checkout
 Similar to the "cart" events this option determines whether the sold products information are collected and sent to FACT-Finder.
-WARNING: For the transmission of products sold to FACT-Finder, the Magento-CronJob mechanism must be working. In the following, you will find an explanation of how to install it.
+WARNING: For the transmission of products sold to FACT-Finder, the Magento-CronJob mechanism must be working. 
 
-#### Attributes
-At the Store View level (also on global) it is possible to add certain attributes to the export. This can be used to export attributes that are not configured for search, facets or sorting.
+#### Disable export feed validation
+Since the version 4.1.10 there's a simple validation mechanism for checking if the export feeds are not empty, contain the correct number of columns/rows etc. This feature may theoretically fail also some correct files.
+So in case you're sure, that your export feeds are correct but you still get error messages, set this to "Yes".
+Also it's recommended to report the issue to the module support.
 
-Please be careful with deleting them again as the FACT-Finder might not work anymore. To handle that it is necessary to reconfigure the FACT-Finder field settings. 128 fields are the limit on FACT-Finder side.
-
-#### Remove html entities and tags
-Like the title said it already. With that option you can decode html entities and strip html tags from attribute labels and values.
-
-### Export Configuration
-At the end of the Export Configuration section you'll find a couple of links.
+#### Links
+* Trigger Realtime Export
+* Download Last Pre-Generated Export
+* Export Link for FACT-Finder Wizard
 
 ##### - Trigger Realtime Export (deprecated)
 Clicking it will cause the browser to display the export inside the browser tab which is not wished normally. Also the export is generated in real-time which can take a long time depending on the amount of products. 
@@ -128,38 +163,12 @@ To get the URL please right-click the link and copy the URL.
 
 ##### - Download Last Pre-Generated Export
 A click on that link will offer you a download of the last export for the selected store.
-
-**This link is only visible if there was already an export of the current selected store.**
+_This link is only visible if there was already an export of the current selected store._
 
 ##### - Export Link for FACT-Finder Wizard
 This is the link which should be configured in FACT-Finder as import URL. To get the URL please right-click the link and copy the URL.
+_This link is only visible if there was already an export of the current selected store._
 
-**This link is only visible if there was already an export of the current selected store.**
-
-#### Trigger Data import
-Determines whether the data import - with download flag if FTP upload is disabled - is triggered after the product data feed has been updated via Magento or System cronjob.
-
-#### Import Delay Enabled
-If enabled, imports will be triggered with a delay between each other. Recommended for usage with FACT-Finder >= 7.1.
-
-#### Trigger Suggest import
-Determines whether the Suggest import is triggered after the data import.
-
-#### Trigger Recommendation import
-Determines whether the Recommendation-Engine import is triggered after the data import.
-
-#### Upload files to FTP host
-If enabled, the product, stock and price feeds are bundled per store in a ZIP file and uploaded to the configured host.
-#### FTP upload configuration
-Here you can configure upload of export files to a remote FTP directory.
-Available settings:
-* Upload files to FTP host - enable the feature and open the rest of settings
-* FTP Host - host where the remote directory is located
-* FTP Port - leave empty for default (21)
-* FTP User - username to log in on the FTP server, use `anonymous` for anonymous uploads
-* FTP Password - password used for authentication
-* FTP Path - path on FTP server where the file should be uploaded to
-* Use SSL - defines, which protocol should be used for FTP connection: FTPS or FTP
 
 ### Data Configuration
 
