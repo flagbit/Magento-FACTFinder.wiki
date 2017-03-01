@@ -11,11 +11,19 @@ _\*1: During installation, the extension adds new access rights to the system. I
 _\*2: Depending on the settings, the option group “General Settings” may be closed. Open the option group by clicking on the green bar._
 
 
-## Using the new options
+## Configuration details
 
 At this point, the installation has already been completed; you may now take advantage of FACT-Finder’s new capabilities. In the following, each of the configuration options will be described briefly below.
 
-### Access Data
+There are the following configuration sections available:
+* [FACT-Finder](#access-configuration)
+* [Fallback Configuration](#fallback-configuration)
+* [Data Configuration](#data-configuration)
+* [Export Configuration](#export-configuration)
+* [Cron Export Settings](#cron-export-settings)
+* [Features Configuration](#features-selection)
+
+### Access Configuration
 
 ![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-access.png)
 
@@ -92,7 +100,7 @@ Enter the desired edge length of the Suggest images in pixels. During the export
 #### Type of Suggest images
 There are several types of images inside Magento that can be defined differently for each product. With this option it's possible to specify which type should be used for Suggest.
 
-### Track product clicks
+#### Track product clicks
 If enabled click tracking is done on the search result pages.
 
 #### Track "Add to cart" Events
@@ -110,7 +118,7 @@ Please be careful with deleting them again as the FACT-Finder might not work any
 #### Remove html entities and tags
 Like the title said it already. With that option you can decode html entities and strip html tags from attribute labels and values.
 
-#### _Export_
+### Export Configuration
 At the end of the Export Configuration section you'll find a couple of links.
 
 ##### - Trigger Realtime Export (deprecated)
@@ -153,7 +161,7 @@ Available settings:
 * FTP Path - path on FTP server where the file should be uploaded to
 * Use SSL - defines, which protocol should be used for FTP connection: FTPS or FTP
 
-### General Config Data
+### Data Configuration
 
 ![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-details.png)
 
@@ -198,7 +206,7 @@ It's possible to define internal IP addresses. Search requests from these IPs wi
 If enabled the logfile `var/log/factfinder.log` will be written from the extension.
 
 
-### Module Selection
+### Features Selection
 At this section it's possible to activate and deactivate the single modules of FACT-Finder respectively use FACT-Finder to replace certain functionalities in the shop. Only the licensed modules should be activated - the others should not work anyway. Enabling unlicensed options that might work anyway may cause additional costs.
 
 ![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-modules.png)
