@@ -16,7 +16,7 @@ _\*2: Depending on the settings, the option group “General Settings” may be 
 At this point, the installation has already been completed; you may now take advantage of FACT-Finder’s new capabilities. In the following, each of the configuration options will be described briefly below.
 
 There are the following configuration sections available:
-* [FACT-Finder](#access-configuration)
+* [FACT-Finder Access Data](#access-configuration)
 * [Fallback Configuration](#fallback-configuration)
 * [Data Configuration](#data-configuration)
 * [Export Configuration](#export-configuration)
@@ -28,9 +28,9 @@ There are the following configuration sections available:
 ![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-access.png)
 
 #### Enabled
-Shows whether the FACT-Finder extension is currently active or not. With multi-store systems, it may be activated for certain areas and deactivated in others. When enabling the extension, a basic test will be performed, such as checks regarding incompatibilities with other extensions.
+Defines whether the FACT-Finder extension is currently active or not. With multi-store systems, it may be activated for certain areas and deactivated in others. When enabling the extension, a basic test will be performed, such as checks regarding incompatibilities with other extensions.
 
-Attention: Problems with enabling the extensions may not only arise because of a false configuration but also if the configured FACT-Finder is not set up properly. Please get in touch with your technical contact at Omikron to let him check the settings of the according FACT-Finder.
+Attention: Problems with enabling the extensions may arise not only because of a false configuration but also if the configured FACT-Finder was not properly set up . Please get in touch with your technical contact at Omikron to let them check the settings.
 The most common problem is a missing data feed at FACT-Finder, however it is possible to do an export with the extension even if that "Enabled" flag is not activated.
 
 #### Server URL <sup>*3</sup>
@@ -58,13 +58,13 @@ Multiple search indexes may be stored within one FACT-Finder server. Each channe
 
 #### Secondary Channel
 It is possible to search in several channels at once (more information about that at [[Secondary Search]]). To add more than one channel here, you can just separate them by semicolon.
-Please consider, that using the secondary also in suggest needs the suggest-proxy to be activated (see below).
+Please consider, that using secondary channels in suggest needs the suggest-proxy to be activated (see below).
 
 #### Language
-During transmission of search results, the FACT-Finder system may also transfers text information. The Language input box permits selecting the language for this text. If no language is selected, FACT-Finder will automatically provide the language which is preferred by the browser.
+Besides delivering of search results, the FACT-Finder system may also transfer text information. The Language input box allows selecting the language for this text. If no language is selected, FACT-Finder will automatically provide the language which is preferred by the browser.
 
 #### Authentication Type
-The Authentication Type defines the security level during transmission of FACT-Finder information between the shop’s web server and the FACT-Finder server. It is recommended to select the level “advanced”. The level must correspond to the configuration in FACT-Finder.
+The Authentication Type defines the security level during transmission of FACT-Finder information between the shop server and the FACT-Finder server. It is recommended to select the level “advanced”. The level must correspond to the configuration in FACT-Finder.
 
 #### Advanced Authentication Prefix
 Security key for transmissions between the web server and the FACT-Finder server. Only applies for authentication type "advanced", and must correspond to the setting on FACT-Finder pages.
