@@ -231,6 +231,11 @@ It's possible to define internal IP addresses. Search requests from these IPs wi
 If enabled the logfile `var/log/factfinder.log` will be written from the extension.  
 
 <br />
+
+### Cron Export Settings
+***
+[Read more here](https://github.com/Flagbit/Magento-FACTFinder/wiki/Data-Export)
+
 <br />
   
 ### Features Selection
