@@ -1,3 +1,6 @@
+
+***
+
 After returning to the admin interface, you need to configure the FACT-Finder extension for service by switching to the Magento configuration interface, which may be found in the menu under System -> Configuration <sup>*1</sup>.
 
 A new item has been added within the configuration area to the catalogue section in the menu on the left side of the window. After choosing the FACT-Finder tab in the catalogue section, the following window will be displayed <sup>*2</sup>.
@@ -10,9 +13,11 @@ _\*1: During installation, the extension adds new access rights to the system. I
 
 _\*2: Depending on the settings, the option group “General Settings” may be closed. Open the option group by clicking on the green bar._
 
+<br />
+<br />
 
 ## Configuration details
-
+***
 At this point, the installation has already been completed; you may now take advantage of FACT-Finder’s new capabilities. In the following, each of the configuration options will be described briefly below.
 
 There are the following configuration sections available:
@@ -23,8 +28,11 @@ There are the following configuration sections available:
 * [Cron Export Settings](#cron-export-settings)
 * [Features Configuration](#features-selection)
 
-### Access Configuration
+<br />
+<br />
 
+### Access Configuration
+***
 ![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-access.png)
 
 #### Enabled
@@ -74,9 +82,11 @@ Second security key for transmissions similar to the prefix.
 
 _\*3: If you get only a URL as access data, the most data can be extracted from there. For example you get `http://myshopname.fact-finder.com:8080/MyShopName-UI` then the **Server-URL** is "myshopname.fact-finder.com", **Server-Port** is "8080" (if none is specified it's "80") and the **Context name** is "MyShopName"_
 
+<br />
+<br />
 
 ### Fallback Configuration
-
+***
 ![magento fact-finder extension configure access data](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-fallback.png)
 
 #### Use Fallback
@@ -84,8 +94,10 @@ If this option is activated, the Magento built-in search will be used as soon as
 
 This option should only be activated if the built-in search works.
 
+<br />
+<br />
 ### Export Configuration
-
+***
 ![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-export.png)
 
 #### Export Images
@@ -169,9 +181,11 @@ _This link is only visible if there was already an export of the current selecte
 This is the link which should be configured in FACT-Finder as import URL. To get the URL please right-click the link and copy the URL.
 _This link is only visible if there was already an export of the current selected store._
 
+<br />
+<br />
 
 ### Data Configuration
-
+***
 ![image:general magento fact-finder extension configuration](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-details.png)
 
 #### Enable Personalization (>= 6.11)
@@ -214,10 +228,13 @@ This option must also be enabled if secondary channels need to be considered for
 It's possible to define internal IP addresses. Search requests from these IPs will be logged as "internal" requests, which causes the optimization to ignore such requests and the logfile analysis can also differ between these types.
 
 #### Debug Log
-If enabled the logfile `var/log/factfinder.log` will be written from the extension.
+If enabled the logfile `var/log/factfinder.log` will be written from the extension.  
 
-
+<br />
+<br />
+  
 ### Features Selection
+***
 At this section it's possible to activate and deactivate the single modules of FACT-Finder respectively use FACT-Finder to replace certain functionalities in the shop. Only the licensed modules should be activated - the others should not work anyway. Enabling unlicensed options that might work anyway may cause additional costs.
 
 ![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-modules.png)
