@@ -177,15 +177,15 @@ _This link is only visible if there was already an export of the current selecte
 #### Enable Personalization (>= 6.11)
 Since FACT-Finder 6.11 it is possible to get personalized search results. To get those, you have to set this flag to "yes". It will send session based data to FACT-Finder on customer login and every search request. All data is hashed and not sent as a clear text. It is necessary to have the Tracking functionality enabled.
 
-#### Use Proxy for Suggest
-By default (if this option is not enabled) the browser of the user will connect directly to the FACT-Finder service to fetch the suggest results. However if this makes problems (e.g. the FACT-Finder service is only reachable from the shop-server) the proxy can be enabled. In this case the Suggest requests will be sent to the shop server which redirects them to FACT-Finder.
-This option must also be enabled if secondary channels need to be considered for Suggest results, as the proxy merges the two suggest results.
+#### Redirect to product details page for single results
+If enabled there won't be a search result with one product any more. Instead the extension will redirect to the details page. 
+_This only works if the ArticleNumberSearch based on regular expression is enabled in FACT-Finder._
 
-#### Product Identifier
-Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static. Please ensure that you have configured the identifier which has the field role "Data record ID" on FACT-Finder side.
+#### Use sorting options
+If enabled, it requires FACT-Finder >= 7.1 and the configuration of the desired sorting options in the FACT-Finder Backend. Differing sorting options for search result and category pages will not be available anymore when using this option.
 
-#### Campaigns Product Identifier
-Since FACT-Finder 6.11 it is possible to set different identifiers for product related campaigns. Please ensure that you have configured the identifier which has the field role "Product number for display" on FACT-Finder side.
+#### Use results per page options
+If enabled, it requires the configuration of the default and alternative results per page options in the FACT-Finder Backend. The option "All" will not be available anymore when using this option.
 
 #### Enable campaigns on product page
 With that flag you can decide whether campaigns should be shown on product detail page or not.
@@ -196,17 +196,19 @@ With that flag you can decide whether product campaigns should be shown on categ
 #### Enable campaigns on start page
 With that flag you can decide whether product campaigns should be shown on the start page of the shop. The product campaign you configure in FACT-Finder >= 7.2, will have to use `start` as the page id condition.
 
+
+#### Product Identifier
+Determines whether the entity id or the SKU is used to load the products from the database. Using the entity id is recommended, but not if they change a lot for example because of frequent automated product imports. In such cases prefer the SKU which should be more static. Please ensure that you have configured the identifier which has the field role "Data record ID" on FACT-Finder side.
+
+#### Campaigns Product Identifier
+Since FACT-Finder 6.11 it is possible to set different identifiers for product related campaigns. Please ensure that you have configured the identifier which has the field role "Product number for display" on FACT-Finder side.
+
 #### Tracking Product Identifier
 Since FACT-Finder 6.11 it is possible to set different identifiers for tracking. Please ensure that you have configured the identifier which has the field role "Product number for tracking" on FACT-Finder side.
 
-#### Redirect to product details page for single results
-If enabled there won't be a search result with one product any more. Instead the extension will redirect to the details page. **This only works if the ArticleNumberSearch based on regular expression is enabled in FACT-Finder.**
-
-#### Use sorting options
-If enabled, it requires FACT-Finder >= 7.1 and the configuration of the desired sorting options in the FACT-Finder Backend. Differing sorting options for search result and category pages will not be available anymore when using this option.
-
-#### Use results per page options
-If enabled, it requires the configuration of the default and alternative results per page options in the FACT-Finder Backend. The option "All" will not be available anymore when using this option.
+#### Use Proxy for Suggest
+By default (if this option is not enabled) the browser of the user will connect directly to the FACT-Finder service to fetch the suggest results. However if this makes problems (e.g. the FACT-Finder service is only reachable from the shop-server) the proxy can be enabled. In this case the Suggest requests will be sent to the shop server which redirects them to FACT-Finder.
+This option must also be enabled if secondary channels need to be considered for Suggest results, as the proxy merges the two suggest results.
 
 #### Internal IPs
 It's possible to define internal IP addresses. Search requests from these IPs will be logged as "internal" requests, which causes the optimization to ignore such requests and the logfile analysis can also differ between these types.
@@ -220,23 +222,24 @@ At this section it's possible to activate and deactivate the single modules of F
 
 ![image:magento fact-finder extension modules](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-modules.png)
 
-#### After Search Navigation
-Enables the ASN / facet functionality in the search.
-
-#### Navigation
-If enabled FACT-Finder will be used for the catalog listing. It is necessary to have the ASN functionality enabled, otherwise there won't be any facets on the category pages.
+#### Tracking
+Enables the FACT-Finder tracking in order to generate better search results. It is the foundation for the recommendations and the personalized results. 
 
 #### Suggest
 Specifies whether AJAX requests should be sent to FACT-Finder directly, or via the web server, to get keyword suggestions.
 
+#### After Search Navigation
+Enables the ASN / facet functionality in the search.
+
+#### Replace Catalog Navigation
+If enabled FACT-Finder will be used for the catalog listing. It is necessary to have the ASN functionality enabled, otherwise there won't be any facets on the category pages.
+
+#### Campaigns
+Enables campaigns for result listing, product detail, shopping cart, category start and the shop start pages.
+
 #### Recommendation
-Uses the FACT-Finder recommendation engine to replace the upselling and cross selling feature of Magento on product detail and shopping cart pages.
+Uses the FACT-Finder recommendation engine to replace the upselling and cross-selling feature of Magento on product detail and shopping cart pages.
 
 #### Tag Cloud
 Replaces the generated "search-terms" of Magento with the data from the FACT-Finder tagcloud.
 
-#### Tracking
-Enables the FACT-Finder tracking in order to generate better search results. It is the foundation for the recommendations and the personalized results. 
-
-#### Campaigns
-Enables campaigns for result listing, product detail, shopping cart, category start and the shop start pages.
