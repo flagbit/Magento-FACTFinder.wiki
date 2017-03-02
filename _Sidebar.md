@@ -28,7 +28,7 @@
 * [[Architecture Overview]]
 
 #### Implementation Details
-* [[Data Export Impl.]]
+* [[Data Export Implementation]]
 * [[Search]]
 * [[Suggest]]
 * [[Faceted Navigation]]
