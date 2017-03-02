@@ -48,6 +48,8 @@ These five fields are exported all the time:
 Additionally all system attributes are exported as a separate csv field. Normally these are attributes like "name", "price", "description" etc. Also all attributes are added as a separate field, which are defined as "sortable" via the Magento attribute property "Used for Sorting in Product Listing". Last but not least there is a possibility to explicitly add attributes to the export.
 In all these cases the attributes won't be inside the "filterable", "numerical" and "searchable" attribute fields anymore.
 
+There's also the possibility to set up unit for numerical attributes. These will be considered when having the setting "Use explicit attribute types" enabled.
+
 ## Delta-Updates
 
 Classic delta updates are not possible with FACT-Finder, this is why it is possible to make a full export just of the data that is updated most often: price and stock information. On FACT-Finder end these files can be merged together.
