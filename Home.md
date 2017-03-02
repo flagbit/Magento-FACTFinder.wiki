@@ -38,7 +38,7 @@ General information about the aim and purpose of the module can be found at the 
 * [[Architecture Overview]]
 
 #### Implementation Details
-* [[Data Export Impl.]]
+* [[Data Export Implementation]]
 * [[Search]]
 * [[Suggest]]
 * [[Faceted Navigation]]
