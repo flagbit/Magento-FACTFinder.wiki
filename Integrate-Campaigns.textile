@@ -18,7 +18,7 @@ Additionally implemented labels for the search and category pages:
 You can also integrate *feedback campaigns* in any other place of your layout by simply adding the following block definition into the layout.
 
 ```xml
-<block type="factfinder_campaign/feedback_search" name="some.feedback.name" template="factfinder/campaign/feedback.phtml">
+<block type="factfinder_campaigns/feedback_search" name="some.feedback.name" template="factfinder/campaign/feedback.phtml">
     <action method="setLabel"><!-- optional -->
         <label>some specific place</label>
     </action>
@@ -26,10 +26,10 @@ You can also integrate *feedback campaigns* in any other place of your layout by
 ```
 
 Possible block types are:
- - factfinder_campaign/feedback_search ->(search and category pages)
- - factfinder_campaign/feedback_cart  -> (cart and checkout pages)
- - factfinder_campaign/feedback_product ->(product page)
- - factfinder_campaign/feedback_page ->(category pages and shop start page)
+ - factfinder_campaigns/feedback_search ->(search and category pages)
+ - factfinder_campaigns/feedback_cart  -> (cart and checkout pages)
+ - factfinder_campaigns/feedback_product ->(product page)
+ - factfinder_campaigns/feedback_page ->(category pages and shop start page)
 
 ---
 
