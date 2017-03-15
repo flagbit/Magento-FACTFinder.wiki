@@ -46,4 +46,4 @@ For *advisory campaigns* it is very similar, except of there are no parameters t
 
 ---
 
-Just have a look at the "layout/factfinder/campaigns.xml":https://github.com/Flagbit/Magento-FACTFinder/blob/next/src/app/design/frontend/base/default/layout/factfinder/campaigns.xml to see all examples and how they are referenced with the other blocks of Magento.
+Just have a look at the "layout/factfinder/campaigns.xml":https://github.com/Flagbit/Magento-FACTFinder/blob/master/src/app/design/frontend/base/default/layout/factfinder/campaigns.xml to see all examples and how they are referenced with the other blocks of Magento.
