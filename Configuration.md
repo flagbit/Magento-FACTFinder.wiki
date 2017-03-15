@@ -96,6 +96,7 @@ This option should only be activated if the built-in search works.
 
 <br />
 <br />
+
 ### Export Configuration
 ***
 ![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-export.png)
