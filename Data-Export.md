@@ -68,7 +68,7 @@ The URL to these two other exports is similar to the product export, just with t
 * `{shop-domain}/factfinder/export/`**price**`?key={password-md5-hash}[&store={storeid}]`
 * `{shop-domain}/factfinder/export/`**stock**`?key={password-md5-hash}[&store={storeid}]`
 
-##FTP Upload
+## FTP Upload
 Version >4.1.8
 
 The module supports also uploading export files to a remote FTP directory, which can be [configured in the backend](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#ftp-upload-configuration). If it was enabled FTP upload is triggered  independently of which way the export was executed.
