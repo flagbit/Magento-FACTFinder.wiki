@@ -38,12 +38,14 @@ The names have the following template: `store_{store-id}_{export-type}.csv`, e.g
 These five fields are exported all the time:
 - `id`: It's the entity id of the database product-records.
 - `sku`: Usually configured for the article number search, it has the field role "Product number for display + campaigns" on FACT-Finder side.
-- `parent_id`: Depending on which identifier (id or sku) is configured for the module, this is the identifier of the parent product (for example that's a configurable product for a simple product). If no parent product exists, the parent_id is the id of the product itself. Usually it has the field role "Product number for tracking" and "Master article number" on FACT-Finder side.
+- `parent_id`: Depending on which identifier (id or sku) is configured for the module, this is the identifier of the parent product (for example that's a configurable product for a simple product). If no parent product exists, the parent_id is the id of the product itself. Usually it has the field role "Data record id", "Product number for tracking" and "Master article number" on FACT-Finder side.
 - `category`: The category path of the product in the format FACT-Finder expects it. It must be configured on FACT-Finder using the field type "categoryPath".
 - `filterable_attributes`: A collection with all attributes that are defined as "filterable" via the Magento attribute property "Use In Layered Navigation". The attributes are formatted in a certain key-value format as FACT-Finder expects it. It must be configured on FACT-Finder side using the field type "multi-attribute".
 - `searchable_attributes`: A collection with all attribute values that are defined as "searchable" via the Magento attribute property "Use in Quick Search". The values are simply separated by comma.
 - `numerical_attributes`: A collection with all attributes that are defined as "filterable" and has the input type "price". It must be configured on FACT-Finder side using the field type "multi-attribute".
 - `deeplink`: The deeplink will be used for the product suggestions and refers to the configurable/parent product.
+
+
 
 Additionally all system attributes are exported as a separate csv field. Normally these are attributes like "name", "price", "description" etc. Also all attributes are added as a separate field, which are defined as "sortable" via the Magento attribute property "Used for Sorting in Product Listing". Last but not least there is a possibility to explicitly add attributes to the export.
 In all these cases the attributes won't be inside the "filterable", "numerical" and "searchable" attribute fields anymore.
