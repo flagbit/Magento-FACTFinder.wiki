@@ -35,7 +35,7 @@ The names have the following template: `store_{store-id}_{export-type}.csv`, e.g
 
 ## Which values are exported?
 
-These five fields are exported all the time:
+These fields are exported all the time:
 - `id`: It's the entity id of the database product-records.
 - `sku`: Usually configured for the article number search, it has the field role "Product number for display + campaigns" on FACT-Finder side.
 - `parent_id`: Depending on which identifier (id or sku) is configured for the module, this is the identifier of the parent product (for example that's a configurable product for a simple product). If no parent product exists, the parent_id is the id of the product itself. Usually it has the field role "Data record id", "Product number for tracking" and "Master article number" on FACT-Finder side.
