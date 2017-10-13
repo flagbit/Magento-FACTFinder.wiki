@@ -23,6 +23,11 @@ _[2]: You may need to verify your user name and password to start the Magento Co
 
 _[3]: In this manual, we assume that the Magento Connect Manager 2.0 is used, which was introduced in version 1.5.0.0 (Community Edition) or 1.10.0.0 (Enterprise Edition). For Magento Connect Manager 1.0, the extension key is the following: `magento-community/Flagbit_Factfinder.`_
 
+## Install through composer
+
+```
+composer require flagbit/factfinder
+```
 
 ## Manual download and installing
 
