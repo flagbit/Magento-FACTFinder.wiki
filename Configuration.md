@@ -164,6 +164,10 @@ Since the version 4.1.10 there's a simple validation mechanism for checking if t
 So in case you're sure, that your export feeds are correct but you still get error messages, set this to "Yes".
 Also it's recommended to report the issue to the module support.
 
+### Export CMS pages 
+With version 4.2 support for exporting cms pages has been added
+For exporting cms pages a secondary channel is needed. Please refer the [exporting cms page](https://github.com/Flagbit/Magento-FACTFinder/wiki/Export-CMS-pages) section of this documentation
+
 #### Links
 * Trigger Realtime Export
 * Download Last Pre-Generated Export
