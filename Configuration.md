@@ -165,7 +165,7 @@ So in case you're sure, that your export feeds are correct but you still get err
 Also it's recommended to report the issue to the module support.
 
 #### Export CMS pages 
-With version 4.2 support for exporting cms pages has been added
+_With version 4.2 support for exporting cms pages has been added_<br>
 For exporting cms pages a secondary channel is needed. Please refer the [exporting cms page](https://github.com/Flagbit/Magento-FACTFinder/wiki/Export-CMS-pages) section of this documentation
 
 #### Links
