@@ -7,6 +7,7 @@
 * [[Installing the module]]
 * [[Configuration]]
 * [[Data Export]]
+* [[Export CMS Pages]]
 * [[Setup Cronjob]]
 
 #### Customizing
