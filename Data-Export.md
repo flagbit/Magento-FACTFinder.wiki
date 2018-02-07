@@ -76,3 +76,20 @@ Version >4.1.8
 The module supports also uploading export files to a remote FTP directory, which can be [configured in the backend](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#ftp-upload-configuration). If it was enabled FTP upload is triggered  independently of which way the export was executed.
 
 The export files get added to a store specific ZIP archive which then gets uploaded to FTP. Please note, FTP upload is triggered only after a successful `product` export. If you want your `stock` and `price` files also to be uploaded in the same archive, make sure they were created before the product export.
+
+## Export CMS Pages
+_Version >= 4.1.14_
+
+In addition to the product data, as of version 4.1.14 CMS pages can also be exported.
+Read more for configuration details at [[Export CMS Pages]]
+
+With parameter --exportCmsForStore {storeId} the factfinder.php script will export cms pages to the export file location as described above /{magento/path}/var/factfinder. The files are named store_{storeId}_cms.csv
+
+The cronjobs have to be configured separately for each storeId
+`55 1 * * * /usr/bin/php -d memory_limit=2G /{magento/path}/shell/factfinder.php --exportCmsForStore 1 > /dev/null`
+
+similar to product exports the cms export file can be triggered and retrieved with http request as follows
+`{shop-domain}/factfinder/export/export?key={password-md5-hash}[&store={storeid}]&resource=cms`
+
+You will find this link in the configuration section [Export Configuration](https://github.com/Flagbit/Magento-FACTFinder/wiki/Configuration#export-configuration) -> "Trigger" -> "CMS"
+
