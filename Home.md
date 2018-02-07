@@ -15,6 +15,7 @@ General information about the aim and purpose of the module can be found at the 
 * [[Installing the module]]
 * [[Configuration]]
 * [[Data Export]]
+* [[Export CMS Pages]]
 * [[Setup Cronjob]]
 
 #### Customizing
