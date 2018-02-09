@@ -15,7 +15,7 @@ Having a look on the [used model class "Suggest.php"](https://github.com/Flagbit
 Of course it's a bigger effort to get the wished search-result layout and design, but actually there is no standard way.
 
 ## Add result of secondary channel to the search result catalog
-To add a new block to the search result page to show results of the secondary channel just follow this [example](https://github.com/Flagbit/Magento-FACTFinder/blob/develop/src/app/design/frontend/base/default/layout/factfinder/core.xml#L52)
+To add a new block to the search result page to show results of the secondary channel, just follow this [example](https://github.com/Flagbit/Magento-FACTFinder/blob/develop/src/app/design/frontend/base/default/layout/factfinder/core.xml#L52)
 Inside the block you've got to set the "name" attribute to the channel name you want to use
 `<action method="setChannel"><name>{secondary_channel_name}</name></action>`
 
