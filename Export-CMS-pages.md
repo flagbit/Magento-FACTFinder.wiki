@@ -23,4 +23,4 @@ cms pages are included in export by default. If you don't want to export several
 Export files will include enabled cms pages only
 
 
-Read more about [Channel configuration in FACT Finder installation wizard](./Channel-configuration-in-FACT-Finder-installation-wizard#importing-cms-pages)
+Read more about [Channel configuration in FACT-Finder installation wizard](./Channel-configuration-in-FACT-Finder-installation-wizard#importing-cms-pages)
