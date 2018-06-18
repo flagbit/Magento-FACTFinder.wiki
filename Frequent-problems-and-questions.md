@@ -40,7 +40,7 @@ See http://stackoverflow.com/questions/18440379/magento-1-7-allowed-memory-size-
 Our two cents:
 Yes, we agree - doing an export on the fly from the database is not so optimal and we want to change that to have it done during a cronjob triggered process where the memory limits can be set differently without influencing the Magento system: #35 
 
-[click tracking is not working](#faq-click-tracking)
+### Click tracking is not working
 Please have a look into [[Tracking]].
 The module tracks all clicks within magento standard container having the css class "col-main". If your templates overwrite magento or factfinder modules default templates, you have to 
 * add this class to your search catalog HTML container or you have to 
