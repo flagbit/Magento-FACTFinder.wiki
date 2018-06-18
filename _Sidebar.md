@@ -9,13 +9,21 @@
 * [[Data Export]]
 * [[Export CMS Pages]]
 * [[Setup Cronjob]]
+* [[Fallback]]
 
 #### Customizing
 * [[Adding functionality]]
 * [[Customize Suggest]]
 * [[Integrate Campaigns]]
 * [[Use a different slider]]
+* [[Secondary Search]]
 * [[ASN customization]]
+* [[Data Export Implementation]]
+* [[Tracking]]
+* [[Recommendation Engine]]
+* [[Tag Cloud]]
+* [[Mobile API Support]]
+
 
 #### [[FAQ|Frequent problems and questions]]
 
@@ -28,17 +36,3 @@
 * [[Guide for Contributors]]
 * [[Architecture Overview]]
 
-#### Implementation Details
-* [[Data Export Implementation]]
-* [[Search]]
-* [[Suggest]]
-* [[Faceted Navigation]]
-* [[Tracking]]
-* [[Campaigns]]
-* [[Recommendation Engine]]
-* [[Tag Cloud]]
-
-#### Special Features
-* [[Secondary Search]]
-* [[Fallback]]
-* [[Mobile API Support]]
