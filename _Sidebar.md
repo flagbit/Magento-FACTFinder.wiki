@@ -7,7 +7,8 @@
 * [[Installing the module]]
 * [[Configuration]]
 * [[Data Export]]
-* [[Export CMS Pages]]
+* [[Export CMS Pages]
+* [[Channel configuration in FACT Finder installation wizard]]
 * [[Setup Cronjob]]
 * [[Fallback]]
 
