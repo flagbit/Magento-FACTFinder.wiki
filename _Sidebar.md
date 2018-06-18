@@ -26,7 +26,7 @@
 
 
 #### [[FAQ|Frequent problems and questions]]
-
+[Click tracking is not working](./Frequent-problems-and-questions#click-tracking-is-not-working)
 
 ***
 
