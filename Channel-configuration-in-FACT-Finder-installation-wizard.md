@@ -13,6 +13,8 @@ Assign the "id" to data record id for unique identification of the page. Best pr
 ![install wizard, field roles](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/develop/documentation/images/config-product-import-field-roles.png)
 This is the basic setup to run the product page import into the FACT-Finder database.
 
+"Field summary" of "Basic settings" in FACT-Finder backend: 
+![field summary, basic settings](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/develop/documentation/images/config-product-import-field-settings-summary.png)
 
 
 ***
