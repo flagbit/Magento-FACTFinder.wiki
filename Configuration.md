@@ -99,10 +99,10 @@ This option should only be activated if the built-in search works.
 
 ### Export Configuration
 ***
-[[documentation/images/config-export.png]]
+[[https://github.com/flagbit/Magento-FACTFinder/blob/master/documentation/images/config-cms-export.png|alt=magento fact-finder extension configure export]]
 
 #### Export Images
-Determines whether images should be included to the export and whether they should be transferred to FACT-Finder. This allows to show thumbnails on suggest results. However, it may lead to a higher server load during the export (time or/and memory usage).
+Determines whether images should be included to the export and whether they should be transferred to FACT-Finder. This allows to show thumbnails on suggest results. However, it may lead to a higher server load during the export (time or/and memory usage). Exporting images of child products is not needed if they are the same as the imagas of the parent.
 
 #### Size of Suggest Images
 The desired dimensions of the Suggest images in pixels. If you do not want them to be resized enter "0". Different width and length may be specified in the following format _40x50_.
@@ -151,6 +151,9 @@ Available settings:
 
 #### Track product clicks
 If enabled click tracking is done on the search result pages.
+
+#### Track navigation clicks
+If enabled product click tracking is done after navigating through category trees also.
 
 #### Track "Add to cart" Events
 Determines whether information should be collected and transferred to FACT-Finder telling which products the users put into the shopping basket. This can be used to improve the search results and can also be used to generate the up-selling and cross-selling data.
