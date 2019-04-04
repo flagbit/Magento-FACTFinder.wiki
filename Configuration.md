@@ -99,7 +99,7 @@ This option should only be activated if the built-in search works.
 
 ### Export Configuration
 ***
-![magento fact-finder extension configure export](https://raw.githubusercontent.com/Flagbit/Magento-FACTFinder/master/documentation/images/config-export.png)
+[[documentation/images/config-export.png]]
 
 #### Export Images
 Determines whether images should be included to the export and whether they should be transferred to FACT-Finder. This allows to show thumbnails on suggest results. However, it may lead to a higher server load during the export (time or/and memory usage).
