@@ -47,10 +47,14 @@ These fields are exported all the time:
 
 
 
-Additionally all system attributes are exported as a separate csv field. Normally these are attributes like "name", "price", "description" etc. Also all attributes are added as a separate field, which are defined as "sortable" via the Magento attribute property "Used for Sorting in Product Listing". Last but not least there is a possibility to explicitly add attributes to the export.
+Additionally all system attributes are exported as a separate csv field. Normally these are attributes like "name", "price", "description" etc. Also all attributes are added as a separate field, which are defined as "sortable" via the Magento attribute property "Used for Sorting in Product Listing". Last but not least there is a possibility to add attributes to an own column (*).
 In all these cases the attributes won't be inside the "filterable", "numerical" and "searchable" attribute fields anymore.
 
 There's also the possibility to set up unit for numerical attributes. These will be considered when having the setting "Use explicit attribute types" enabled.
+
+(*) If you want to export addidional attributes to own coloums in an csv file, you have to do the following two steps:
+- set "Use explicit attribute types" to "no" and
+- add the attribute to the list "FACT-Finder Export Configuration" -> "Attributes"
 
 ## Delta-Updates
 
